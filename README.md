@@ -33,3 +33,7 @@ Voortgang blijft behouden bij een taalwissel en bij een update vanuit versie 1.0
 
 ## Versie 1.2 – Schone welkomstafbeelding
 De tekstballon, oude menukaarten en koptekst zijn verwijderd uit de afbeelding van sAAm. De robot heeft een eigen portret zonder ingebedde interface. Alle dertien ondersteuningstalen en voortgang uit 1.1 blijven behouden.
+
+## Versie 1.3 – Uitspraak alfabet
+Alle alfabetletters in les 01.02 worden afgespeeld vanuit 26 vaste MP3-opnames, ook bij luisteren en langzaam afspelen en bij de toetsvragen. De overige woorden worden nog via de Nederlandse browserstem uitgesproken. In les 01.03 wordt de klinker in een voorbeeldwoord afgespeeld in plaats van als losse letternaam.
+Opname: Jcwf, Wikimedia Commons, CC BY-SA 4.0, verknipt in 26 clips. Meer info: assets/alphabet/BRON.txt.
