@@ -1,0 +1,26 @@
+# TAAIent – Nederlands leren met sAAm
+Samen woorden, samen verder.
+
+## GitHub Pages
+1. Maak de repository `TAAIent` aan bij teraasupportlab.
+2. Pak de ZIP uit en upload alle bestanden (incl. assets-map) direct in de hoofdmap van de repository.
+3. Kies Settings → Pages → Deploy from a branch → main → / (root) → Save.
+4. Open https://teraasupportlab.github.io/TAAIent/ zodra Pages gepubliceerd is.
+
+## Versie 1.0
+- Vier ondersteuningstalen: Nederlands, Oekraïens, Arabisch en Engels. Doeltaal: Nederlands.
+- 15 modulekaarten; module 1 heeft 10 lessen met uitleg, Nederlandse voorleesvoorbeelden, nazeggen, oefeningen, toets en voortgang.
+- Modules 2–15 zijn nog niet uitgewerkt.
+- De oefeningen en toets gebruiken dezelfde vragenpool, de toets in willekeurige volgorde. De toets geeft feedback per vraag. Vanaf 80% is de les voltooid; beste score blijft lokaal bewaard.
+- Voor uitspraak gebruikt deze versie de Web Speech API met een Nederlandse stem op het apparaat. Bij ontbreken van een stem verschijnt een melding. Spreken gebeurt door zelf nazeggen; geen uitspraakbeoordeling of microfoonopname.
+- Voortgang staat in localStorage, alleen op het gebruikte apparaat en in dezelfde browser. Geen account, centrale opslag of externe analyse.
+- Desktop: 1000 × 500 CSS-pixels. Mobiel: responsief, verticaal scrollen waar nodig.
+- sAAm: goedgekeurde groene conceptafbeelding. Ter AA-logo: overgenomen uit de eerder bestaande Ter AA-startpagina.
+- Prototype: inhoud, vertalingen, uitspraak en toetsvorm laten valideren door een NT2-docent voordat de methode als formeel onderwijs of beoordeling wordt ingezet. Niet bedoeld als officiële taalniveautoets.
+
+## Bestanden
+index.html – interface
+style.css – vormgeving
+lessons.js – module- en lesinhoud
+app.js – navigatie, audio, oefeningen, toets en opslag
+assets/ – sAAm en Ter AA-logo
