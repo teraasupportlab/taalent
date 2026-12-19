@@ -1,0 +1,453 @@
+{
+  "acht": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-acht.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Nl-acht.ogg",
+    "local": "assets/words/acht.mp3"
+  },
+  "bal": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-bal.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"bal\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nl-bal.ogg",
+    "local": "assets/words/bal.mp3"
+  },
+  "been": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-been.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"been\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nl-been.ogg",
+    "local": "assets/words/been.mp3"
+  },
+  "boek": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-boek.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"boek\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nl-boek.ogg",
+    "local": "assets/words/boek.mp3"
+  },
+  "bomen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-bomen.ogg",
+    "artist": "Marcel Coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"bomen\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nl-bomen.ogg",
+    "local": "assets/words/bomen.mp3"
+  },
+  "boom": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-boom.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"boom\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Nl-boom.ogg",
+    "local": "assets/words/boom.mp3"
+  },
+  "boot": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-boot.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"boot\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nl-boot.ogg",
+    "local": "assets/words/boot.mp3"
+  },
+  "bot": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-bot.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"bot\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nl-bot.ogg",
+    "local": "assets/words/bot.mp3"
+  },
+  "brief": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-brief.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"brief\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/Nl-brief.ogg",
+    "local": "assets/words/brief.mp3"
+  },
+  "buren": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-buren.ogg",
+    "artist": "Marcel Coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"buren\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Nl-buren.ogg",
+    "local": "assets/words/buren.mp3"
+  },
+  "bus": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-bus.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"bus\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Nl-bus.ogg"
+  },
+  "dak": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-dak.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"dak\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Nl-dak.ogg"
+  },
+  "dank je": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-dank_je.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC0",
+    "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "description": "Wikiwoordenboek audio",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nl-dank_je.ogg"
+  },
+  "deur": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-deur.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"deur\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Nl-deur.ogg"
+  },
+  "doei": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-doei.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Nl-doei.ogg"
+  },
+  "fiets": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-fiets.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"fiets\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nl-fiets.ogg",
+    "local": "assets/words/fiets.mp3"
+  },
+  "glas": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-glas.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"glas\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/Nl-glas.ogg"
+  },
+  "goed": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-goed.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"goed\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nl-goed.ogg"
+  },
+  "hallo": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-hallo.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"hallo\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/Nl-hallo.ogg"
+  },
+  "huis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-huis.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"huis\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Nl-huis.ogg"
+  },
+  "hut": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-hut.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"hut\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Nl-hut.ogg"
+  },
+  "huur": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-huur.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Nl-huur.ogg"
+  },
+  "ijs": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-ijs.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"ijs\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Nl-ijs.ogg"
+  },
+  "ja": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-ja.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation for \"ja\"  — male voice.",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nl-ja.ogg"
+  },
+  "kaas": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-kaas.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"kaas\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/52/Nl-kaas.ogg"
+  },
+  "kat": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-kat.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"kat\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Nl-kat.ogg"
+  },
+  "lamp": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-lamp.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"lamp\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Nl-lamp.ogg"
+  },
+  "licht": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-licht.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"licht\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Nl-licht.ogg"
+  },
+  "maan": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-maan.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"maan\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nl-maan.ogg"
+  },
+  "maken": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-maken.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"maken\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Nl-maken.ogg"
+  },
+  "man": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-man.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"man\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Nl-man.ogg"
+  },
+  "map": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-map.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Nl-map.ogg"
+  },
+  "meet": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-meet.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Nl-meet.ogg"
+  },
+  "met": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-met.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"met\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Nl-met.ogg"
+  },
+  "muis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-muis.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"muis\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Nl-muis.ogg"
+  },
+  "muur": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-muur.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"muur\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Nl-muur.ogg"
+  },
+  "nee": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-nee.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"nee\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Nl-nee.ogg"
+  },
+  "neus": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-neus.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"neus\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nl-neus.ogg"
+  },
+  "pen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-pen.ogg",
+    "artist": "Hooiwind",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"pen\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Nl-pen.ogg"
+  },
+  "pot": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-pot.ogg",
+    "artist": "GerardM",
+    "license": "CC BY 2.5",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+    "description": "male voice pronunciation for \"pot\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/30/Nl-pot.ogg"
+  },
+  "raam": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-raam.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"raam\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Nl-raam.ogg"
+  },
+  "sap": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-sap.ogg",
+    "artist": "",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Nl-sap.ogg"
+  },
+  "schaar": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-schaar.ogg",
+    "artist": "GerardM",
+    "license": "CC BY 2.5",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+    "description": "Dutch pronunciation of \"schaar\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Nl-schaar.ogg"
+  },
+  "schip": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-schip.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"schip\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Nl-schip.ogg"
+  },
+  "schoen": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-schoen.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"schoen\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Nl-schoen.ogg"
+  },
+  "school": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-school.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"school\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nl-school.ogg"
+  },
+  "stoel": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-stoel.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"stoel\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Nl-stoel.ogg"
+  },
+  "tas": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-tas.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Dutch pronunciation",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/98/Nl-tas.ogg"
+  },
+  "trein": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-trein.ogg",
+    "artist": "Ejhoekstra",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "Uitspraak van trein",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Nl-trein.ogg"
+  },
+  "vies": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-vies.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"vies\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Nl-vies.ogg"
+  },
+  "vis": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-vis.ogg",
+    "artist": "Marcel coenders",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+    "description": "male voice pronunciation for \"vis\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Nl-vis.ogg"
+  },
+  "vuur": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-vuur.ogg",
+    "artist": "GerardM",
+    "license": "CC BY 2.5",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.5",
+    "description": "Dutch pronunciation of \"vuur\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Nl-vuur.ogg"
+  },
+  "weg": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-weg.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"weg\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Nl-weg.ogg"
+  },
+  "zeep": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-zeep.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "male voice pronunciation for \"zeep\" .",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Nl-zeep.ogg"
+  },
+  "zon": {
+    "source": "https://commons.wikimedia.org/wiki/File:Nl-zon.ogg",
+    "artist": "GerardM",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "description": "Dutch pronunciation of \"zon\"",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Nl-zon.ogg"
+  }
+}
