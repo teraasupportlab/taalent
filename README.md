@@ -30,3 +30,6 @@ De taalkeuze is in het startscherm, het hoofdmenu en in de kopbalk beschikbaar.
 Nederlands, Oekraïens, Arabisch, Engels, Pools, Turks, Somalisch, Tigrinya, Dari, Perzisch, Spaans, Darija (Marokkaans-Arabisch) en Deens.
 De uitleg, bediening, woordbetekenissen en vragen in module 1 zijn uitgebreid. De nieuwe vertalingen zijn conceptvertalingen en moeten door moedertaalsprekers en een NT2-docent worden nagekeken.
 Voortgang blijft behouden bij een taalwissel en bij een update vanuit versie 1.0, mits hetzelfde websiteadres en dezelfde browser worden gebruikt.
+
+## Versie 1.2 – Schone welkomstafbeelding
+De tekstballon, oude menukaarten en koptekst zijn verwijderd uit de afbeelding van sAAm. De robot heeft een eigen portret zonder ingebedde interface. Alle dertien ondersteuningstalen en voortgang uit 1.1 blijven behouden.

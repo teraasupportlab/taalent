@@ -14,3 +14,8 @@
 .hero-copy .translation{font-size:13px}
 .language-menu{font-size:12px;margin-left:auto;max-width:170px;overflow-wrap:anywhere}
 @media(max-width:600px){.hero-copy .language-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.language-menu{max-width:100%;margin-left:0}.sectionhead{flex-wrap:wrap}.sectionhead>div:first-child{width:100%}.progressbox{margin-left:auto}}
+
+/* Clean sAAm portrait: independent of the language menu, no embedded UI. */
+.hero-art img{position:absolute;inset:0;width:100%;height:100%;max-width:100%;object-fit:cover;object-position:50% 25%}
+.hero-art:after{background:linear-gradient(90deg,transparent 83%,#eef6e6 100%);pointer-events:none}
+@media(max-width:999px){.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%}.hero-art:after{background:linear-gradient(0deg,#eef6e6 0%,transparent 13%)}}
