@@ -24,3 +24,9 @@ style.css – vormgeving
 lessons.js – module- en lesinhoud
 app.js – navigatie, audio, oefeningen, toets en opslag
 assets/ – sAAm en Ter AA-logo
+
+## Versie 1.1 – 13 ondersteuningstalen
+De taalkeuze is in het startscherm, het hoofdmenu en in de kopbalk beschikbaar.
+Nederlands, Oekraïens, Arabisch, Engels, Pools, Turks, Somalisch, Tigrinya, Dari, Perzisch, Spaans, Darija (Marokkaans-Arabisch) en Deens.
+De uitleg, bediening, woordbetekenissen en vragen in module 1 zijn uitgebreid. De nieuwe vertalingen zijn conceptvertalingen en moeten door moedertaalsprekers en een NT2-docent worden nagekeken.
+Voortgang blijft behouden bij een taalwissel en bij een update vanuit versie 1.0, mits hetzelfde websiteadres en dezelfde browser worden gebruikt.

@@ -5,3 +5,12 @@
 @media(min-width:1000px){.samples{grid-template-columns:repeat(auto-fit,minmax(75px,1fr))}.lessoncard{gap:7px;padding:11px 15px}.lessoncard .translation{padding:6px 9px}.sample{font-size:18px;padding:7px 4px}.listenrow .translation{max-width:380px}}
 .sample small{line-height:1.12}
 @media(min-width:1000px){.sample small{font-size:10px}.sample{padding:6px 3px}.lessoncard{gap:6px}.lessoncard .translation{font-size:12px}.lessoncard p{font-size:13px}}
+/* Expanded language picker. */
+.hero-copy .language-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+.hero-copy .language-grid button{font-size:11px;padding:7px 5px;text-align:center;line-height:1.15;overflow-wrap:anywhere;min-height:32px}
+.hero-copy .language-grid button.selected{padding:6px 4px}
+.hero-copy{gap:7px;padding-top:12px;padding-bottom:12px}
+.hero-copy h1{font-size:29px}
+.hero-copy .translation{font-size:13px}
+.language-menu{font-size:12px;margin-left:auto;max-width:170px;overflow-wrap:anywhere}
+@media(max-width:600px){.hero-copy .language-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.language-menu{max-width:100%;margin-left:0}.sectionhead{flex-wrap:wrap}.sectionhead>div:first-child{width:100%}.progressbox{margin-left:auto}}
