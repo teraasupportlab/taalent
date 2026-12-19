@@ -40,3 +40,8 @@ Opname: Jcwf, Wikimedia Commons, CC BY-SA 4.0, verknipt in 26 clips. Meer info: 
 
 ## Versie 1.4 – Grotere leskaarten
 Letters, voorbeeldwoorden, pictogrammen en antwoordopties hebben grotere afmetingen in alle lessen. De bestaande, goedgekeurde alfabetopnames uit 1.3 zijn ongewijzigd.
+
+## Versie 1.5 – Uitspraak voorbeeldwoorden
+55 menselijke Nederlandse opnames (54 losse woorden plus “dank je”) zijn gekoppeld aan de leskaarten, alle luistervragen en het groepsgewijs afspelen. De uitspraak van het alfabet (26 lokale MP3's) is ongewijzigd. Normaal en langzaam afspelen gebruiken dezelfde bronopname, met behoud van toonhoogte.
+11 woordopnames worden lokaal meegeleverd; 44 worden online afgespeeld vanaf hun rechtstreekse Wikimedia Commons-bestandsadres, vanwege een tijdelijke downloadlimiet bij die bron. Deze 44 vereisen internet en toegang tot Wikimedia. Bij afspeelfouten verschijnt een foutmelding; er wordt voor deze woorden niet teruggevallen op de browserstem. De vier eigen voorbeeldzinnen (“Ik ben sAAm”, “Ik lees”, “Ik leer”, “Ik leer Nederlands”) zijn nog browserstem omdat geen passende menselijke opname is gevonden.
+Herkomst en licentie per woord: assets/words/BRONNEN.txt en SOURCES.json. De bronnen zijn met de Commons API gecontroleerd; de lokale MP3's zijn technisch decodeerbaar. Online afspelen en uitspraak moeten nog in de browser worden beoordeeld.
