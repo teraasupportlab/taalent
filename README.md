@@ -37,3 +37,6 @@ De tekstballon, oude menukaarten en koptekst zijn verwijderd uit de afbeelding v
 ## Versie 1.3 – Uitspraak alfabet
 Alle alfabetletters in les 01.02 worden afgespeeld vanuit 26 vaste MP3-opnames, ook bij luisteren en langzaam afspelen en bij de toetsvragen. De overige woorden worden nog via de Nederlandse browserstem uitgesproken. In les 01.03 wordt de klinker in een voorbeeldwoord afgespeeld in plaats van als losse letternaam.
 Opname: Jcwf, Wikimedia Commons, CC BY-SA 4.0, verknipt in 26 clips. Meer info: assets/alphabet/BRON.txt.
+
+## Versie 1.4 – Grotere leskaarten
+Letters, voorbeeldwoorden, pictogrammen en antwoordopties hebben grotere afmetingen in alle lessen. De bestaande, goedgekeurde alfabetopnames uit 1.3 zijn ongewijzigd.

@@ -20,3 +20,37 @@
 .hero-art:after{background:linear-gradient(90deg,transparent 83%,#eef6e6 100%);pointer-events:none}
 @media(max-width:999px){.hero-art img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 24%}.hero-art:after{background:linear-gradient(0deg,#eef6e6 0%,transparent 13%)}}
 .audio-source{font-size:10px;color:#52714e;text-decoration:underline;align-self:flex-end}
+
+/* V1.4 — readable, large letter and word cards on desktop and mobile. */
+.samples{align-items:stretch}
+.sample{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:68px;padding:7px 4px;line-height:1.04}
+.sample-word{font-size:28px;font-weight:850;line-height:1.05;max-width:100%;overflow-wrap:normal}
+.sample-word.sample-long{font-size:22px;overflow-wrap:anywhere}
+.sample small{margin:0;line-height:1.1}
+.sample .sample-picture{font-size:28px;line-height:1.07;font-weight:400}
+.sample .sample-hint{font-size:15px;line-height:1.15}
+.sample .sample-gloss{font-size:12px;line-height:1.15;overflow-wrap:anywhere;max-width:100%}
+.samples[data-large-letters="true"] .sample-word{font-size:36px}
+.samples[data-large-letters="true"] .sample-word.sample-long{font-size:22px}
+.samples[data-count="7"] .sample-word,.samples[data-count="8"] .sample-word{font-size:23px}
+.samples[data-count="7"][data-large-letters="true"] .sample-word,.samples[data-count="8"][data-large-letters="true"] .sample-word{font-size:31px}
+.samples[data-count="7"],.samples[data-count="8"]{gap:4px}
+.prompt{font-size:31px}
+.choice{font-size:23px;line-height:1.15;min-height:44px;padding:7px}
+.inputanswer input{font-size:22px}
+@media(min-width:1000px){
+  .samples{grid-template-columns:repeat(var(--sample-count,4),minmax(0,1fr))}
+  .samples[data-count="2"]{--sample-count:2}.samples[data-count="3"]{--sample-count:3}.samples[data-count="4"]{--sample-count:4}.samples[data-count="5"]{--sample-count:5}.samples[data-count="6"]{--sample-count:6}.samples[data-count="7"]{--sample-count:7}.samples[data-count="8"]{--sample-count:8}
+  .lessoncard{gap:6px;padding:10px 14px}
+  .sample .sample-gloss{font-size:11px}
+  .sample .sample-picture{font-size:25px}
+}
+@media(max-width:999px){
+  .samples{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .sample{min-height:88px;padding:9px 5px}
+  .sample .sample-picture{font-size:30px}
+  .sample-word{font-size:28px}
+  .sample-word.sample-long{font-size:22px}
+  .samples[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .samples[data-count="7"] .sample-word,.samples[data-count="8"] .sample-word{font-size:26px}
+}
