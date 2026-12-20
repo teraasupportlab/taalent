@@ -75,8 +75,17 @@ function overall(){return lessonSets.reduce((n,_,i)=>n+completed(i),0)}
 const totalLessons=()=>lessonSets.reduce((n,l)=>n+l.length,0);
 function lastLesson(){return state.lesson===activeLessons().length-1}
 function openModule(m){if(!lessonSets[m])return;state.module=m;let i=activeLessons().findIndex((_,j)=>(bestScore(m,j)||0)<80);beginLesson(i<0?0:i)}
-let alphabetAudio=null, audioGeneration=0, audioVolumeChain=null;
-function stop(){audioGeneration++;if(alphabetAudio){alphabetAudio.pause();alphabetAudio.onended=null;alphabetAudio.onerror=null;alphabetAudio=null}if(audioVolumeChain){audioVolumeChain.close();audioVolumeChain=null}}
+let alphabetAudio=null, audioGeneration=0, audioVolumeChain=null, activeUtterance=null;
+const speechEngine=window.speechSynthesis;
+function selectedDutchVoice(){
+ if(!speechEngine||typeof SpeechSynthesisUtterance!=='function'||typeof approvedSpeechVoice==='undefined')return null;
+ return speechEngine.getVoices().find(v=>v.voiceURI===approvedSpeechVoice.uri&&v.lang.toLowerCase()===approvedSpeechVoice.lang.toLowerCase())||speechEngine.getVoices().find(v=>v.name===approvedSpeechVoice.name&&v.lang.toLowerCase()===approvedSpeechVoice.lang.toLowerCase())||null;
+}
+function speechKey(message){return /^@letter:[A-Z]$/.test(message)?message:message.trim().toLowerCase().replace(/[.!?]+$/,'');}
+function speechEntry(message){return typeof approvedSpeech!=='undefined'&&typeof message==='string'&&Object.hasOwn(approvedSpeech,speechKey(message))?approvedSpeech[speechKey(message)]:null;}
+function releaseMP3(){if(alphabetAudio){alphabetAudio.pause();alphabetAudio.onended=null;alphabetAudio.onerror=null;alphabetAudio=null}if(audioVolumeChain){audioVolumeChain.close();audioVolumeChain=null}}
+
+function stop(){audioGeneration++;if(activeUtterance){activeUtterance.onend=null;activeUtterance.onerror=null;activeUtterance=null;speechEngine?.cancel()}releaseMP3()}
 const recordingErrors={nl:'Opname niet beschikbaar. Probeer het later opnieuw.',uk:'Запис недоступний. Спробуй пізніше.',ar:'التسجيل غير متاح. حاول مرة أخرى لاحقًا.',en:'Recording unavailable. Try again later.',pl:'Nagranie niedostępne. Spróbuj później.',tr:'Kayıt kullanılamıyor. Daha sonra tekrar dene.',so:'Codka lama heli karo. Mar kale isku day.',ti:'ድምጺ ኣይርከብን። ጸኒሕካ ፈትን።',prs:'صدا در دسترس نیست. بعداً کوشش کن.',fa:'ضبط در دسترس نیست. بعداً دوباره تلاش کن.',es:'Grabación no disponible. Inténtalo más tarde.',ary:'التسجيل ما متاحش. عاود جرّب من بعد.',da:'Optagelsen er ikke tilgængelig. Prøv igen senere.'};
 function recordedAudioError(){const el=document.querySelector('.audio-note');if(el){el.textContent=recordingErrors[saved.lang]||recordingErrors.en;el.classList.add('show')}}
 function recordedSource(message){
@@ -93,16 +102,35 @@ function audioItems(message){
  if(/^@letter:[A-Z](?:\. @letter:[A-Z])*$/.test(message))return [...message.matchAll(/@letter:([A-Z])/g)].map(m=>'@letter:'+m[1]);
  return [message];
 }
-function hasLocalAudio(message){const items=audioItems(message);return items.length>0&&items.every(x=>!!recordedSource(x));}
+// A fragment is available with the approved voice, or with an existing local fallback.
+function hasLocalAudio(message){const items=audioItems(message),voice=selectedDutchVoice();return items.length>0&&items.every(x=>!!(voice&&speechEntry(x))||!!recordedSource(x));}
 function playItems(items,slow=false){
- stop();const generation=audioGeneration;const playable=audioItems(items).filter(x=>recordedSource(x));
+ stop();const generation=audioGeneration;const voice=selectedDutchVoice();const playable=audioItems(items).filter(x=>voice&&speechEntry(x)||recordedSource(x));
  if(!playable.length){recordedAudioError();return}
- const player=new Audio();alphabetAudio=player;audioVolumeChain=typeof taalentVolumeChain==='function'?taalentVolumeChain(player):null;let index=0,failed=false;
- const error=()=>{if(generation!==audioGeneration||failed)return;failed=true;stop();recordedAudioError()};
- const next=()=>{if(generation!==audioGeneration||failed)return;
+ let index=0,failed=false;
+ const alive=()=>generation===audioGeneration&&!failed;
+ const error=()=>{if(!alive())return;failed=true;stop();recordedAudioError()};
+ function fallback(message){
+  if(!alive())return;
+  const path=recordedSource(message);if(!path){error();return}
+  releaseMP3();const player=new Audio();alphabetAudio=player;
+  audioVolumeChain=typeof taalentVolumeChain==='function'?taalentVolumeChain(player):null;
+  audioVolumeChain?.set(path);player.src=path;player.playbackRate=slow?.72:1;player.preservesPitch=true;
+  player.onended=()=>{if(alive()){releaseMP3();next()}};player.onerror=error;player.play().catch(error);
+ }
+ function next(){
+  if(!alive())return;
   if(index>=playable.length){stop();return}
-  player.onended=next;player.onerror=error;const path=recordedSource(playable[index++]);audioVolumeChain?.set(path);player.src=path;player.playbackRate=slow?.72:1;player.preservesPitch=true;player.play().catch(error);
- };next();
+  const message=playable[index++],entry=speechEntry(message);
+  if(!voice||!entry){fallback(message);return}
+  try{
+   const u=new SpeechSynthesisUtterance(entry.text);activeUtterance=u;u.voice=voice;u.lang=voice.lang;u.rate=entry.rate*(slow?.72:1);u.pitch=1;u.volume=1;
+   u.onend=()=>{if(!alive()||activeUtterance!==u)return;activeUtterance=null;next()};
+   u.onerror=()=>{if(!alive()||activeUtterance!==u)return;activeUtterance=null;fallback(message)};
+   speechEngine.speak(u);
+  }catch{activeUtterance=null;fallback(message)}
+ }
+ next();
 }
 function speak(message,slow=false){if(message.startsWith('@list:')){try{playItems(JSON.parse(message.slice(6)),slow)}catch{recordedAudioError()}return}
  if(/^@letter:[A-Z](?:\. @letter:[A-Z])*$/.test(message)){playItems([...message.matchAll(/@letter:([A-Z])/g)].map(m=>'@letter:'+m[1]),slow);return}
@@ -149,16 +177,16 @@ function explain(l){
   const gloss=saved.lang==='nl'?'':(meaning?.[saved.lang]||glossFor(x.word)||(meaning?.en?(saved.lang==='en'?'':'EN · ')+meaning.en:''));
   return `<${tag} class="sample ${available?'':'sample-static'}" ${available?`data-say="${esc(x.say)}" aria-label="${esc(x.word+' – '+U('listen'))}"`:''}>${role}${state.module>=3?picture+word:word+picture}${gloss?`<small class="sample-gloss" dir="${rtl(saved.lang)?'rtl':'ltr'}">${esc(gloss)}</small>`:''}${x.say?`<span class="audio-indicator ${available?'':'unavailable'}" title="${esc(available?U('listen'):recordingErrors[saved.lang])}" aria-label="${esc(available?U('listen'):recordingErrors[saved.lang])}">${available?'▶':'🔇'}</span>`:''}</${tag}>`;
  }).join('');
- return `<article class="lessoncard ${p.practical?'practical-card':''}"><h2>${esc(p.title)}</h2><p>${esc(p.desc.nl)}</p>${tr(p.desc)}<div class="samples" data-count="${p.samples.length}" ${state.module===0&&(state.lesson===1||state.lesson===2)?'data-large-letters="true"':''}>${samples}</div><div class="listenrow">${audioBtn(requested)}${audioBtn(requested,true)}${requested.length>playable.length?`<span class="audio-status" title="${esc(recordingErrors[saved.lang])}">🔇 ${requested.length-playable.length}/${requested.length}</span>`:''}${state.module===0&&state.lesson===1?'<a class="audio-source" href="https://commons.wikimedia.org/wiki/File:Nl-Dutch_alphabet.ogg" target="_blank" rel="noopener noreferrer">Audio: Jcwf · CC BY-SA 4.0</a>':playable.length?'<a class="audio-source" href="assets/words/BRONNEN.txt" target="_blank" rel="noopener noreferrer">Audio: BRONNEN.txt</a>':''}</div>${audioNote()}</article><div class="nav">${action('‹ '+U('back'),'prev','secondary',state.page===0?'disabled':'')}<span class="counter">${esc(U('page'))} ${state.page+1}/${l.pages.length}</span>${action((last?U('startpractice'):U('next'))+' ›',last?'practice':'nextpage','primary')}</div>`;
+ return `<article class="lessoncard ${p.practical?'practical-card':''}"><h2>${esc(p.title)}</h2><p>${esc(p.desc.nl)}</p>${tr(p.desc)}<div class="samples" data-count="${p.samples.length}" ${state.module===0&&(state.lesson===1||state.lesson===2)?'data-large-letters="true"':''}>${samples}</div><div class="listenrow">${audioBtn(requested)}${audioBtn(requested,true)}${requested.length>playable.length?`<span class="audio-status" title="${esc(recordingErrors[saved.lang])}">🔇 ${requested.length-playable.length}/${requested.length}</span>`:''}${state.module===0&&state.lesson===1?'<a class="audio-source" href="https://commons.wikimedia.org/wiki/File:Nl-Dutch_alphabet.ogg" target="_blank" rel="noopener noreferrer">Audio: Jcwf · CC BY-SA 4.0</a>':playable.length?'<a class="audio-source" href="assets/words/BRONNEN.txt" target="_blank" rel="noopener noreferrer">MP3: BRONNEN.txt</a>':''}</div>${audioNote()}</article><div class="nav">${action('‹ '+U('back'),'prev','secondary',state.page===0?'disabled':'')}<span class="counter">${esc(U('page'))} ${state.page+1}/${l.pages.length}</span>${action((last?U('startpractice'):U('next'))+' ›',last?'practice':'nextpage','primary')}</div>`;
 }
-// A dialogue uses matching human recordings only; unmatched full sentences stay text-only.
+// A dialogue uses approved speech or a matching local recording.
 function dialoguePage(l,p,last){
  const rows=p.dialogue.map(({role,word,say})=>{
   const available=!!say&&hasLocalAudio(say), name=role==='saam'?'sAAm':T(M2roleLabels.you), meaning=glossFor(word);
   return `<div class="roleline ${role==='saam'?'saam-line':'you-line'}"><span class="role-avatar" aria-hidden="true">${role==='saam'?'<img src="assets/saam.png" alt="">':'👤'}</span><div class="role-body"><b>${esc(name)}</b><strong>${esc(word)}</strong>${meaning?`<small dir="${rtl(saved.lang)?'rtl':'ltr'}">${esc(meaning)}</small>`:''}</div>${available?`<button class="audio role-audio" data-say="${esc(say)}" aria-label="${esc(U('listen')+': '+word)}">▶</button>`:`<span class="role-silent" aria-label="${esc(recordingErrors[saved.lang])}" title="${esc(recordingErrors[saved.lang])}">🔇</span>`}</div>`;
  }).join('');
  const requested=p.dialogue.map(x=>x.say).filter(x=>x&&hasLocalAudio(x));
- return `<article class="lessoncard dialogue-card"><h2>${esc(p.title)}</h2><p>${esc(p.desc.nl)}</p>${tr(p.desc)}<div class="rolelines">${rows}</div><div class="listenrow">${requested.length?`<a class="audio-source" href="assets/words/BRONNEN.txt" target="_blank" rel="noopener noreferrer">Audio: BRONNEN.txt</a>`:''}</div>${audioNote()}</article><div class="nav">${action('‹ '+U('back'),'prev','secondary',state.page===0?'disabled':'')}<span class="counter">${esc(U('page'))} ${state.page+1}/${l.pages.length}</span>${action((last?U('startpractice'):U('next'))+' ›',last?'practice':'nextpage','primary')}</div>`;
+ return `<article class="lessoncard dialogue-card"><h2>${esc(p.title)}</h2><p>${esc(p.desc.nl)}</p>${tr(p.desc)}<div class="rolelines">${rows}</div><div class="listenrow">${requested.length?`<a class="audio-source" href="assets/words/BRONNEN.txt" target="_blank" rel="noopener noreferrer">MP3: BRONNEN.txt</a>`:''}</div>${audioNote()}</article><div class="nav">${action('‹ '+U('back'),'prev','secondary',state.page===0?'disabled':'')}<span class="counter">${esc(U('page'))} ${state.page+1}/${l.pages.length}</span>${action((last?U('startpractice'):U('next'))+' ›',last?'practice':'nextpage','primary')}</div>`;
 }
 const orderLabels={
  empty:M('Tik op de woorden hieronder.|Натискай слова нижче.|اضغط على الكلمات أدناه.|Tap the words below.|Klikaj słowa poniżej.|Aşağıdaki kelimelere dokun.|Taabo erayada hoose.|ኣብ ታሕቲ ዘለዉ ቃላት ጠውቕ።|روی واژه‌های زیر بزن.|روی واژه‌های زیر بزن.|Pulsa las palabras de abajo.|كليكي على الكلمات اللي لتحت.|Tryk på ordene nedenfor.'),
@@ -180,9 +208,12 @@ function fitLesson(){
  for(const c of ['compact-a','compact-b','compact-c']){if(card.scrollHeight<=card.clientHeight+1)break;card.classList.add(c);}
 }
 window.addEventListener('resize',()=>{document.querySelector('.lessoncard')?.classList.remove('compact-a','compact-b','compact-c');fitLesson()});
-function render(){document.documentElement.lang=saved.lang;langSelect.value=saved.lang;view.innerHTML=state.view==='welcome'?welcome():state.view==='menu'?menu():lessonPage();document.querySelector('#status').textContent=(storageOK?U('local'):U('noStorage'))+' · '+overall()+'/'+(totalLessons());document.querySelector('#help').setAttribute('aria-label',U('help'));fitLesson();}
+function updateVoiceStatus(){const el=document.querySelector('#status');if(el){const voice=selectedDutchVoice();el.textContent=(storageOK?U('local'):U('noStorage'))+' · '+overall()+'/'+totalLessons()+' · '+(voice?'Google NL':'MP3');el.title=voice?'Google Nederlands · docent-goedgekeurde uitspraak':'Google Nederlands niet beschikbaar; bestaande MP3-opnames als reserve / Google Dutch unavailable; using existing recordings';}}
+function render(){document.documentElement.lang=saved.lang;langSelect.value=saved.lang;view.innerHTML=state.view==='welcome'?welcome():state.view==='menu'?menu():lessonPage();document.querySelector('#status').textContent=(storageOK?U('local'):U('noStorage'))+' · '+overall()+'/'+(totalLessons());document.querySelector('#help').setAttribute('aria-label',U('help'));updateVoiceStatus();fitLesson();}
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b||b.disabled)return;if(b.dataset.lang){setLang(b.dataset.lang);if(document.querySelector('#dialog').open)document.querySelector('#dialog').close();return}if(b.dataset.module!==undefined){let i=+b.dataset.module;if(i<lessonSets.length){openModule(i)}else showDialog(modules[i][1].nl,U('unavailable'));return}if(b.dataset.lesson!==undefined){beginLesson(+b.dataset.lesson);return}if(b.dataset.tab){startTab(b.dataset.tab);return}if(b.dataset.say!==undefined){speak(b.dataset.say,!!b.dataset.slow);return}if(b.dataset.answer!==undefined){submitAnswer(b.dataset.answer);return}if(b.dataset.word!==undefined){let i=Number(b.dataset.word);if(!state.answered&&state.order[state.idx]?.type==='order'&&!state.chosenTokens.includes(i)){state.chosenTokens.push(i);render()}return}if(b.dataset.unword!==undefined){let i=Number(b.dataset.unword);if(!state.answered&&state.order[state.idx]?.type==='order'){state.chosenTokens=state.chosenTokens.filter(x=>x!==i);render()}return}
-switch(b.dataset.action){case'languages':languageDialog();break;case'menu':go('menu');break;case'nextpage':state.page++;render();break;case'prev':state.page--;render();break;case'practice':startTab('practice');break;case'explain':startTab('explain');break;case'test':startTab('test');break;case'checkorder':{const q=state.order[state.idx];if(!state.answered&&q?.type==='order'&&state.chosenTokens.length===q.tokens.length)submitAnswer(state.chosenTokens.map(i=>q.tokens[i]).join(' '));break;}case'nextquestion':nextQuestion();break;case'nextlesson':beginLesson(Math.min(activeLessons().length-1,state.lesson+1));break;case'reset':if(confirm(U('confirm'))){saved.best={};save();document.querySelector('#dialog').close();go('menu')}break}}
+switch(b.dataset.action){case'languages':languageDialog();break;case'menu':go('menu');break;case'nextpage':stop();state.page++;render();break;case'prev':stop();state.page--;render();break;case'practice':startTab('practice');break;case'explain':startTab('explain');break;case'test':startTab('test');break;case'checkorder':{const q=state.order[state.idx];if(!state.answered&&q?.type==='order'&&state.chosenTokens.length===q.tokens.length)submitAnswer(state.chosenTokens.map(i=>q.tokens[i]).join(' '));break;}case'nextquestion':nextQuestion();break;case'nextlesson':beginLesson(Math.min(activeLessons().length-1,state.lesson+1));break;case'reset':if(confirm(U('confirm'))){saved.best={};save();document.querySelector('#dialog').close();go('menu')}break}}
 );
 document.addEventListener('submit',e=>{if(e.target.matches('.inputanswer')){e.preventDefault();submitAnswer(e.target.querySelector('input').value)}});
 langSelect.addEventListener('change',()=>setLang(langSelect.value));document.querySelector('#home').addEventListener('click',()=>go('welcome'));document.querySelector('#help').addEventListener('click',()=>showDialog(U('help'),U('helpDesc').split(' · ')[0]+'\n\n🔇 '+recordingErrors[saved.lang],true));document.querySelector('#closeDialog').addEventListener('click',()=>document.querySelector('#dialog').close());render();
+
+if(speechEngine&&typeof speechEngine.addEventListener==='function')speechEngine.addEventListener('voiceschanged',()=>{if(state.view==='lesson'&&state.tab==='explain')render();else updateVoiceStatus()});

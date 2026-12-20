@@ -1,0 +1,28 @@
+TAAIent v4.6 — docent-goedgekeurde computerstem
+================================================
+Plaats alle bestanden in de bestaande hoofdmap van TAAIent.
+Deze ZIP bevat alleen nieuwe of gewijzigde bestanden.
+
+Alle 398 tekstfragmenten, inclusief de 26 letters, zijn door Peter goedgekeurd
+met Google Nederlands (nl-NL) en snelheid 0,85. De fonetische aanpassingen
+zijn alleen voor de afspeeltekst; de zichtbare lesteksten blijven ongewijzigd.
+Normaal speelt de goedgekeurde stem af; Langzaam gebruikt 72% van die snelheid.
+
+De browser op het apparaat van de student moet Google Nederlands aanbieden.
+Deze stem is niet op alle browsers/apparaten beschikbaar en kan internet nodig
+hebben. Er wordt niet automatisch een andere, niet-goedgekeurde stem gekozen.
+Als Google Nederlands ontbreekt of afspelen mislukt, wordt een bestaande MP3
+gebruikt waar die beschikbaar is. Er zijn 325 lokale menselijke opnames;
+de overige 73 hebben zonder de goedgekeurde stem geen audio.
+Onderaan de site staat Google NL of MP3 als aanwijzing welke optie beschikbaar is.
+Dit is geen garantie dat de online stemdienst op dat moment kan afspelen.
+
+Test eerst op de apparaten die studenten gebruiken, vooral een telefoon en
+een schoolcomputer. Verwijder de MP3-bestanden pas na die controle.
+De zoekopdracht naar menselijke MP3's is niet meer nodig voor de computerstem.
+Killroy, lesmateriaal en alle 13 ondersteuningstalen blijven behouden.
+
+Controle: 398 unieke sleutels uit het definitieve JSON-bestand, JS-syntax,
+gesimuleerde spraak en MP3-fallback, 15 modules en 146 lessen, 128 aanvullende
+praktijkpagina's en 256 nieuwe vragen gecontroleerd. De echte stem op
+verschillende apparaten moet nog door de docent getest worden.
