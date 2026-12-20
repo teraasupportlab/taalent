@@ -75,8 +75,8 @@ function overall(){return lessonSets.reduce((n,_,i)=>n+completed(i),0)}
 const totalLessons=()=>lessonSets.reduce((n,l)=>n+l.length,0);
 function lastLesson(){return state.lesson===activeLessons().length-1}
 function openModule(m){if(!lessonSets[m])return;state.module=m;let i=activeLessons().findIndex((_,j)=>(bestScore(m,j)||0)<80);beginLesson(i<0?0:i)}
-let alphabetAudio=null, audioGeneration=0;
-function stop(){audioGeneration++;if(alphabetAudio){alphabetAudio.pause();alphabetAudio.onended=null;alphabetAudio.onerror=null;alphabetAudio=null}}
+let alphabetAudio=null, audioGeneration=0, audioVolumeChain=null;
+function stop(){audioGeneration++;if(alphabetAudio){alphabetAudio.pause();alphabetAudio.onended=null;alphabetAudio.onerror=null;alphabetAudio=null}if(audioVolumeChain){audioVolumeChain.close();audioVolumeChain=null}}
 const recordingErrors={nl:'Opname niet beschikbaar. Probeer het later opnieuw.',uk:'Запис недоступний. Спробуй пізніше.',ar:'التسجيل غير متاح. حاول مرة أخرى لاحقًا.',en:'Recording unavailable. Try again later.',pl:'Nagranie niedostępne. Spróbuj później.',tr:'Kayıt kullanılamıyor. Daha sonra tekrar dene.',so:'Codka lama heli karo. Mar kale isku day.',ti:'ድምጺ ኣይርከብን። ጸኒሕካ ፈትን።',prs:'صدا در دسترس نیست. بعداً کوشش کن.',fa:'ضبط در دسترس نیست. بعداً دوباره تلاش کن.',es:'Grabación no disponible. Inténtalo más tarde.',ary:'التسجيل ما متاحش. عاود جرّب من بعد.',da:'Optagelsen er ikke tilgængelig. Prøv igen senere.'};
 function recordedAudioError(){const el=document.querySelector('.audio-note');if(el){el.textContent=recordingErrors[saved.lang]||recordingErrors.en;el.classList.add('show')}}
 function recordedSource(message){
@@ -97,11 +97,11 @@ function hasLocalAudio(message){const items=audioItems(message);return items.len
 function playItems(items,slow=false){
  stop();const generation=audioGeneration;const playable=audioItems(items).filter(x=>recordedSource(x));
  if(!playable.length){recordedAudioError();return}
- const player=new Audio();alphabetAudio=player;let index=0,failed=false;
- const error=()=>{if(generation!==audioGeneration||failed)return;failed=true;player.pause();recordedAudioError()};
+ const player=new Audio();alphabetAudio=player;audioVolumeChain=typeof taalentVolumeChain==='function'?taalentVolumeChain(player):null;let index=0,failed=false;
+ const error=()=>{if(generation!==audioGeneration||failed)return;failed=true;stop();recordedAudioError()};
  const next=()=>{if(generation!==audioGeneration||failed)return;
-  if(index>=playable.length){alphabetAudio=null;return}
-  player.onended=next;player.onerror=error;player.src=recordedSource(playable[index++]);player.playbackRate=slow?.72:1;player.preservesPitch=true;player.play().catch(error);
+  if(index>=playable.length){stop();return}
+  player.onended=next;player.onerror=error;const path=recordedSource(playable[index++]);audioVolumeChain?.set(path);player.src=path;player.playbackRate=slow?.72:1;player.preservesPitch=true;player.play().catch(error);
  };next();
 }
 function speak(message,slow=false){if(message.startsWith('@list:')){try{playItems(JSON.parse(message.slice(6)),slow)}catch{recordedAudioError()}return}

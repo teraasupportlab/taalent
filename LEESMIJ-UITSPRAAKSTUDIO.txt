@@ -1,0 +1,36 @@
+TAAIent – v4.3 Uitspraakstudio en afspeelvolume
+------------------------------------------------
+Plaats alle bestanden uit deze ZIP in de bestaande hoofdmap van de GitHub Pages-site.
+De bestanden app.js en index.html vervangen de vorige versies; Killroy is behouden.
+De overige bestanden zijn nieuw. Geen originele audiobestanden worden vervangen.
+
+Open https://teraasupportlab.github.io/taalent/uitspraakstudio.html
+De pagina staat los van het hoofdmenu en is niet bedoeld voor studenten.
+Let op: dit is een publieke URL, geen wachtwoordbeveiligde omgeving.
+
+1. Selecteer een Nederlandse stem (bij voorkeur nl-NL). De stemmen komen uit je
+   browser/besturingssysteem; de keuze hangt af van het apparaat.
+2. Selecteer een van de 73 nog ontbrekende teksten. Als een menselijke opname
+   inmiddels lokaal beschikbaar is in word-audio.js, wordt het item niet getoond.
+3. Pas de uitspraaktekst en snelheid aan. De originele studententekst blijft gelijk.
+4. Beluister de volledige computeruitspraak. Keur deze goed of markeer voor hercontrole.
+   Een wijziging van uitspraaktekst, snelheid of stem maakt de eerdere goedkeuring ongeldig.
+5. Exporteer het controlebestand en stuur de JSON naar ChatGPT. Je kunt later importeren.
+   De lokale voortgang wordt in deze browser bewaard. Exporteer als back-up.
+6. De export bevat instellingen, geen MP3's. De computerstem wordt in deze versie
+   NIET in de studentenlessen gebruikt. Na controle volgt pas de audio-update.
+   Om identieke uitspraak op alle apparaten te garanderen, moet de goedgekeurde
+   stem later als audio worden gegenereerd/geëxporteerd en opnieuw gecontroleerd.
+
+Volume: 325 lokale MP3's gemeten met FFmpeg volumedetect. Per opname wordt
+bij afspelen via Web Audio een gain toegepast, met als richtwaarde -20 dB
+gemiddeld en maximaal -2 dB voorspelde digitale piek. Dit is geen garantie
+voor identiek waargenomen volume; piekerige opnames kunnen relatief zacht blijven.
+Originele bestanden worden niet aangepast (ook de ND-opnames niet).
+79 opnames krijgen minstens +1 dB; 134 minstens -1 dB.
+Nieuwe toekomstige opnames zonder profiel blijven ongewijzigd.
+
+Tests: JS-syntax; 73 teksten; goedkeuring pas na volledig afspelen, wijzigen,
+filteren en export met gesimuleerde Nederlandse stem en DOM. Geen werkende
+lokale Chromium-installatie beschikbaar: de werkelijke weergave en Nederlandse
+stem moeten op jouw browser worden getest.
