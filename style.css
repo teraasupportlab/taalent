@@ -150,3 +150,120 @@
 .dialogue-card .listenrow{min-height:12px}
 @media(min-width:1000px){.dialogue-card .roleline{padding:3px 7px;gap:7px}.dialogue-card .role-avatar{flex-basis:28px;height:28px}.dialogue-card .role-body strong{font-size:16px}.dialogue-card .rolelines{gap:3px}.dialogue-card .role-body small{font-size:10.5px}}
 @media(max-width:600px){.roleline.you-line{margin-left:10px}.roleline.saam-line{margin-right:10px}.role-body{grid-template-columns:1fr}.role-body small{grid-column:1}.role-body strong{font-size:16px}.role-body b{font-size:12px}}
+
+/* TAAIent – grotere leertekst. De desktop blijft 1000 × 500 CSS-pixels.
+   Bij een volle kaart worden eerst witruimte en pictogrammen verkleind. */
+.brandname small{font-size:12px}
+select{font-size:15px}
+.hero-copy .language-grid button{font-size:14px;min-height:32px;line-height:1.1}
+.hero-copy h1{font-size:34px}
+.hero-copy p{font-size:18px;line-height:1.25}
+.hero-copy .translation{font-size:16px;line-height:1.25}
+.kicker{font-size:13px}
+.sectionhead p,.progressbox{font-size:14px}
+.module strong{font-size:18px;line-height:1.1}
+.module small{font-size:13px;line-height:1.1}
+.module .soon{font-size:11px}
+.module.menu-compact strong{font-size:17px}
+.module.menu-compact small{font-size:12px}
+.lessonheading h1{font-size:24px;line-height:1.12}
+.lessonheading small{font-size:14px;line-height:1.1}
+.sidebar h2,.extended-module .sidebar h2{font-size:15px;line-height:1.14}
+.back,.lessonlink{font-size:14px}
+.lessonlink span{font-size:12px}
+.tab{font-size:15px;padding:6px}
+.lessoncard h2,.extended-module .lessoncard h2{font-size:23px;line-height:1.12}
+.lessoncard p,.extended-module .lessoncard p{font-size:17px;line-height:1.25}
+.lessoncard .translation,.extended-module .lessoncard .translation{font-size:15px;line-height:1.2}
+.samples .sample-word,.module2 .samples .sample-word,.module3 .samples .sample-word,.extended-module .samples .sample-word{font-size:33px;line-height:1.08;overflow-wrap:anywhere}
+.samples .sample-word.sample-long,.module2 .samples .sample-word.sample-long,.module3 .samples .sample-word.sample-long,.extended-module .samples .sample-word.sample-long{font-size:25px;line-height:1.08}
+.samples[data-count="5"] .sample-word:not(.sample-long),.samples[data-count="6"] .sample-word:not(.sample-long),.samples[data-count="7"] .sample-word:not(.sample-long),.samples[data-count="8"] .sample-word:not(.sample-long){font-size:28px}
+.samples[data-large-letters="true"] .sample-word:not(.sample-long),
+.samples[data-count][data-large-letters="true"] .sample-word:not(.sample-long){font-size:50px;line-height:1}
+.samples[data-large-letters="true"] .sample-word.sample-long{font-size:28px}
+.samples .sample .sample-gloss,.module2 .samples .sample .sample-gloss,.module3 .samples .sample .sample-gloss,.extended-module .samples .sample .sample-gloss{font-size:15px;line-height:1.12}
+.sample .sample-hint{font-size:17px}
+.module3 .sample .number-visual{font-size:48px}
+.module2 .prompt,.extended-module .prompt,.prompt{font-size:30px}
+.choice,.module2 .choice,.module3 .choice,.extended-module .choice{font-size:22px;line-height:1.12}
+.inputanswer input{font-size:24px}
+.audio{font-size:14px;padding:6px 9px}
+.nav .counter{font-size:14px}
+.nav .primary,.nav .secondary{font-size:15px}
+.feedback{font-size:16px}
+.order-token{font-size:20px}
+.order-placeholder,.order-check{font-size:16px}
+.role-body strong{font-size:21px;line-height:1.12}
+.role-body small{font-size:15px;line-height:1.12}
+.role-body b{font-size:13px}
+.role-body{grid-template-columns:75px minmax(0,1fr)}
+.dialogue-card .roleline{padding:3px 7px}
+@media(min-width:1000px){
+  #stage{grid-template-rows:58px minmax(0,1fr) 32px}
+  header{padding:5px 16px}
+  .hero-copy{gap:6px;padding:10px 20px}
+  .menu{padding:9px 14px}
+  .sectionhead{margin-bottom:6px}
+  .module .topline{min-height:28px;padding-right:75px}
+  .module .emoji{font-size:27px}
+  .module .soon{max-width:83px;font-size:10px}
+  .module.menu-compact .emoji{font-size:23px}
+  .module.menu-compact .topline{min-height:23px}
+  .lessonlayout{grid-template-columns:230px minmax(0,1fr)}
+  .sidebar,.extended-module .sidebar{gap:2px;padding:7px}
+  .lessonlink,.extended-module .lessonlink{min-height:25px;padding:4px 5px}
+  .lessonlink .lessonlabel{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+  .mainlesson{padding:7px 12px;gap:5px;grid-template-rows:auto auto minmax(0,1fr) auto}
+  .lessoncard,.module2 .lessoncard,.module3 .lessoncard,.extended-module .lessoncard{padding:8px 12px;gap:5px;justify-content:center}
+  .samples .sample,.extended-module .samples .sample{min-height:0;padding:5px 4px 10px}
+  .extended-module .sample .sample-picture{font-size:33px}
+  .listenrow{gap:4px}
+  .lessoncard .translation{padding:4px 7px}
+  .nav .secondary,.nav .primary{min-height:34px;padding:6px 12px}
+  /* Dichte lessen: geef de letter- en woordkaarten voorrang op de decoratie. */
+  .lessoncard.compact-a,.lessoncard.compact-b,.lessoncard.compact-c{padding:4px 8px;gap:3px}
+  .lessoncard.compact-a .sample,.lessoncard.compact-b .sample,.lessoncard.compact-c .sample{min-height:0;padding:3px 3px 8px;gap:2px}
+  .lessoncard.compact-b .sample-picture,.lessoncard.compact-c .sample-picture{font-size:23px!important}
+  .lessoncard.compact-b p,.lessoncard.compact-c p{font-size:15px;line-height:1.2}
+  .lessoncard.compact-b .translation,.lessoncard.compact-c .translation{font-size:13px;line-height:1.18}
+  .lessoncard.compact-b .samples .sample .sample-gloss,.lessoncard.compact-c .samples .sample .sample-gloss{font-size:13px;line-height:1.08}
+  .lessoncard.compact-c h2{font-size:20px}
+  .lessoncard.compact-b .samples .sample-word,.lessoncard.compact-c .samples .sample-word{font-size:28px!important}
+  .lessoncard.compact-b .samples .sample-word.sample-long,.lessoncard.compact-c .samples .sample-word.sample-long{font-size:22px!important}
+  .lessoncard.compact-b .samples[data-large-letters="true"] .sample-word:not(.sample-long),.lessoncard.compact-c .samples[data-large-letters="true"] .sample-word:not(.sample-long){font-size:44px!important}
+  .lessoncard.compact-c .number-visual{font-size:42px!important}
+  .lessoncard.compact-b .choice,.lessoncard.compact-c .choice{font-size:20px;padding:5px;min-height:35px}
+  .lessoncard.compact-b .order-token,.lessoncard.compact-c .order-token{font-size:18px}
+  .lessoncard.compact-b .role-body strong,.lessoncard.compact-c .role-body strong{font-size:19px}
+  .lessoncard.compact-b .role-body small,.lessoncard.compact-c .role-body small{font-size:13px}
+  .lessoncard.compact-b .audio,.lessoncard.compact-c .audio{padding:3px 7px;font-size:13px}
+}
+@media(max-width:999px){
+  .samples .sample{min-height:95px}
+  .module .soon{font-size:12px}
+  .hero-copy .language-grid button{font-size:14px;min-height:41px}
+  .lessonheading h1{font-size:23px}
+  .sidebar .lessonlink{font-size:14px}
+  .choice{font-size:20px}
+}
+@media(max-width:600px){
+  .role-body{grid-template-columns:1fr}
+  .role-body small{grid-column:1}
+  .samples .sample-word,.module2 .samples .sample-word,.module3 .samples .sample-word,.extended-module .samples .sample-word{font-size:28px}
+  .samples .sample-word.sample-long,.module2 .samples .sample-word.sample-long,.module3 .samples .sample-word.sample-long,.extended-module .samples .sample-word.sample-long{font-size:22px}
+  .samples[data-count][data-large-letters="true"] .sample-word:not(.sample-long){font-size:46px}
+  .hero-copy h1{font-size:31px}
+  .hero-copy .language-grid button{font-size:13px}
+  .nav .primary,.nav .secondary{font-size:13px}
+  .nav .counter{font-size:12px}
+}
+/* Specificity guard for four-card phrases and alphabet cards. */
+.module2 .samples[data-count="4"] .sample-word.sample-long,
+.extended-module .samples[data-count="4"] .sample-word.sample-long{font-size:23px}
+.samples[data-large-letters="true"] .sample-word:not(.sample-long){font-size:50px!important}
+@media(min-width:1000px){
+  .lessoncard,.module2 .lessoncard,.module3 .lessoncard,.extended-module .lessoncard{justify-content:safe center}
+}
+@media(max-width:600px){
+  .samples[data-large-letters="true"] .sample-word:not(.sample-long){font-size:46px!important}
+}
