@@ -43,3 +43,9 @@ Module 02 – praktijkupdate
 - 8 extra dialoogpagina's, 17 extra vragen (8 woordvolgorde-opdrachten), 146 bestaande lessen behouden.
 - JavaScript-testharnas: 104 nieuwe dialoogweergaven (8 × 13 talen), 1.560 antwoorden in oefen- en toetsmodus, 208 woordvolgorde-antwoorden via klikhandlers, telkens ook ongedaan maken gecontroleerd. Alle acht lesscores behaald; foutantwoord controle geslaagd. Alle gesprekregels hebben een vertaling in de 12 ondersteuningstalen. De 17 afspeelbare spreekbeurten verwijzen naar bestaande lokale bestanden; 9 zijn tekst-only.
 - Geen nieuwe audiobestanden. Geen nieuwe audio op gehoor getoetst; conceptvertalingen niet door moedertaalsprekers gevalideerd. De Chromium-binary ontbreekt in deze testomgeving, dus geen daadwerkelijke desktop/mobiele rendercontrole van de nieuwe dialoogpagina's. Geen GitHub Pages-publicatie.
+
+Versie 4.2 – praktijkupdate:
+- 15 modules en 146 lessen; 128 nieuwe oefenpagina's en 256 nieuwe vragen; de acht nieuwe gesprekken van module 2 behouden.
+- JavaScript-testharnas: 1.664 nieuwe les-taalcombinaties, 3.328 nieuwe antwoorden, 208 woordvolgorde-antwoorden via klikhandlers met ongedaan maken. Alle bestaande 146 lessleutels blijven identiek. Alle lokale woord-audioverwijzingen bestaan en MP3's gedecodeerd met FFmpeg.
+- 325 lokale unieke fragmenten, 57 bekende bron zonder lokaal bestand, 16 nog zonder geverifieerde bron. 12 nieuwe MP3's. Wikimedia gaf 429; Tatoeba leverde één van drie exacte resterende matches. Geen synthetische stem.
+- De echte browserweergave en uitspraak op gehoor zijn nog niet getest. De grotere typografie en contextvragen zijn voorbereid voor 1000 × 500; lange vertalingen en mobiele weergave na publicatie controleren.

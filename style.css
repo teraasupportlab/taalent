@@ -267,3 +267,8 @@ select{font-size:15px}
 @media(max-width:600px){
   .samples[data-large-letters="true"] .sample-word:not(.sample-long){font-size:46px!important}
 }
+
+/* Contextvragen voor modules 3–15: lange zinnen blijven binnen de leskaart. */
+.module3 .prompt.practical-prompt,.extended-module .prompt.practical-prompt{font-size:21px;line-height:1.2;font-weight:750;overflow-wrap:anywhere}
+.practical-card p{font-weight:550}
+@media(min-width:1000px){.lessoncard.compact-c .prompt.practical-prompt{font-size:18px}}

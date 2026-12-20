@@ -5,9 +5,9 @@ Samen woorden, samen verder.
 
 ## Installatie op GitHub Pages
 1. Download en pak de ZIP uit. Bewaar eerst een kopie van de huidige repository.
-2. Upload de uitgepakte bestanden direct naar de hoofdmap van repository `TAAIent`. Laat de submappen `assets/` intact. Zorg dat ook `.nojekyll` aanwezig is.
+2. Upload de uitgepakte bestanden direct naar de hoofdmap van repository `taalent`. Laat de submappen `assets/` intact. Zorg dat ook `.nojekyll` aanwezig is.
 3. Kies zo nodig Settings → Pages → Deploy from a branch → main → / (root) → Save.
-4. Open https://teraasupportlab.github.io/TAAIent/ zodra Pages gepubliceerd is. Deze oplevering heeft zelf niets gepubliceerd.
+4. Open https://teraasupportlab.github.io/taalent/ zodra Pages gepubliceerd is. Deze oplevering heeft zelf niets gepubliceerd.
 
 ## Inhoud
 Alle 15 modules zijn geopend. De 26 eerdere lessen en de bestaande bronbestanden voor sAAm, het Ter AA-logo, de figuren, de vertalingen van modules 1–3 en de 60 lokale MP3's zijn behouden. De 120 nieuwe lessen bestaan uit korte Nederlandse beginnersuitleg, woordkaarten met grote pictogrammen, contextvragen, oefeningen, feedback, lesquiz en cumulatieve eindtoets per module.
@@ -75,7 +75,16 @@ Op verzoek en met bevestiging van Peter is TAAIent uitsluitend voor niet-commerc
 De lijst INSPREEKLIJST.txt bevat fragmenten waarvoor nog geen vereiste bron is gevonden. Geen synthetische stem of kunstmatige samenvoeging van woorden.
 
 ## Actuele audio-update
-313 van 398 unieke menselijke fragmenten lokaal; 69 bronvermeldingen zonder lokaal bestand; 16 fragmenten zonder geverifieerde bron. Geen TTS, geen externe streaming. Nieuwe bestanden zijn gedownload en technisch gecontroleerd; uitspraak nog niet onafhankelijk op gehoor gecontroleerd. De oudere aantallen hierboven beschrijven voorgaande tussenversies.
+325 van 398 unieke menselijke fragmenten lokaal; 57 bronvermeldingen zonder lokaal bestand; 16 fragmenten zonder geverifieerde bron. Geen TTS, geen externe streaming. Nieuwe bestanden zijn gedownload en technisch gecontroleerd; uitspraak nog niet onafhankelijk op gehoor gecontroleerd. De oudere aantallen hierboven beschrijven voorgaande tussenversies.
 
 ## Module 02 – extra praktijksituaties
 Alle acht bestaande lessen hebben een extra dialoogpagina met sAAm en de student, met ondersteuning in de 13 talen. Oefen beide rollen met een klasgenoot. Er zijn 17 nieuwe vragen, waaronder acht woordvolgorde-opdrachten. De bestaande lesnummers en scores blijven behouden. De dialoog gebruikt uitsluitend passende, reeds aanwezige menselijke opnames: 17 van de 26 spreekbeurten hebben audio; de andere negen zijn lees- en spreekoefeningen zonder opname. Er is geen automatische uitspraakbeoordeling toegevoegd. Deze update bevat uitsluitend de gewijzigde bestanden; pak deze over de bestaande 4.1-versie uit.
+
+## Versie 4.2 – praktijk en uitspraak (20 december 2026)
+Modules 3–15 zijn uitgebreid: elk van de 128 bestaande lessen heeft één extra praktijkpagina en twee nieuwe quizvragen, inclusief woordvolgorde waar dat passend is. Module 1 en de acht nieuwe gesprekken van module 2 blijven behouden; 146 lessen in totaal. De praktijksituaties en antwoorden zijn bewust in het Nederlands. De algemene praktijkinstructie en vraagtypen zijn in alle 13 talen beschikbaar; de bestaande meertalige woordenkaarten blijven behouden. De grotere letters zijn geïntegreerd. Het nieuwe runtimebestand practice-all.js bevat de praktijksituaties.
+
+12 extra menselijke MP3-opnames toegevoegd: dankjewel, Denemarken, docent, dokter, donkergroen, douche, euro, formulier, geen probleem, goedemiddag, gram en hoe heet u. De eerste elf zijn via de bestaande Wikimedia-bronnen opgehaald en technisch geconverteerd. Wikimedia gaf daarna HTTP 429 met Retry-After: 600; de downloadronde is gestopt. De laatste opname is een exact Tatoeba-exportmatch met CC BY-NC-ND 3.0, waarvan de oorspronkelijke MP3 ongewijzigd is opgenomen. Andere Tatoeba-matches (pardon, lees) gaven HTTP 404. De bronvermeldingen staan in SOURCES.json en BRONNEN.txt.
+
+Actueel: 325/398 unieke fragmenten lokaal (inclusief 26 alfabetletters); 57 bronvermeldingen zonder bestand en 16 fragmenten zonder geverifieerde bron. NOG-TE-DOWNLOADEN.txt bevat de resterende inventaris. Geen TTS, geen kunstmatig samengestelde spraak en geen externe streaming. Opnames niet afzonderlijk op gehoor gecontroleerd. De extra praktijkpagina's hergebruiken bestaande audio; nieuwe Nederlandse contextzinnen zijn tekst-only. De vertalingen en didactische inhoud blijven conceptmateriaal, niet onafhankelijk gevalideerd.
+
+Voor deze update: pak de ZIP uit en upload met behoud van de mappenstructuur naar de bestaande repository taalent. Alleen gewijzigde en nieuwe bestanden zijn opgenomen. De ZIP bevat niet opnieuw alle bestaande lessen en audiobestanden. De inhoud wordt door index.html met cacheversie 4.2-praktijk1 geladen.
