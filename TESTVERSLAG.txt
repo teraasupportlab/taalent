@@ -1,0 +1,45 @@
+TAAIent 4.0 – technische controle, 19 december 2026
+
+- 15 modules, 146 lessen: aantallen gecontroleerd.
+- JavaScript-syntaxis: alle JS-bestanden gecontroleerd met node --check.
+- De lesgegevens van de eerdere 26 lessen, de 60 bestaande MP3-bestanden, het logo en de sAAm-afbeelding zijn behouden.
+- Chromium-test met lokaal ingeladen HTML, CSS en JavaScript: 1.898 les-taalcombinaties, 2.301 uitlegpagina's, geen JavaScript-fouten of gemeten card-overflow bij 1000 x 500. De echte lokale HTTP- en file-navigatie was in deze testomgeving geblokkeerd; de test gebruikte daarom een inline testharnas met een localStorage-vervanger, geen live GitHub Pages-deployment.
+- Alle 146 lessen met Nederlandse toetsvragen doorlopen; 894 beschikbare vragen correct afgehandeld met de automatische scorelogica. Alle lesrecords kwamen op 100% in het testgeheugen. De totale vragenpool bevat 1.305 items, inclusief luistervragen die momenteel niet beschikbaar zijn.
+- Extra controle van de 13 hoofdmenu's en 1.614 oefenvraagweergaven: geen gemeten overflow of afgekapt kindelement in de gecontroleerde weergaven. Mobiele representatieve weergave getest op 390 x 844, zonder horizontale scroll. Niet ieder mobiel scherm of apparaat getest.
+- Alle 60 MP3's technisch gedecodeerd met FFmpeg zonder fouten. Uitspraak, accenten en daadwerkelijke browseraudio niet beluisterd.
+- Geen synthetische stem als fallback. Ontbrekende opnames niet als aanwezig geteld.
+- Inhoudelijke NT2-validatie, moedertaalcontrole van vertalingen, echte audio voor alle woorden en volledige praktijkproef met studenten blijven open.
+
+Audio-update 20 december 2026
+- Nieuwste Library-versies 4.0 en 3.0 vergeleken: alle 34 lokale woordbestanden identiek; geen extra bestand in 3.0.
+- 13 bronpagina's extra gecontroleerd op beschrijving, auteur en licentie: dinsdag, woensdag, donderdag, vrijdag, zaterdag, zondag, morgen, afspraak, uur, vandaag, gisteren, minuut, januari. Bestanden niet opgehaald; geen nieuwe spraak op gehoor gecontroleerd.
+- Download van aangenaam mislukte door DNS-resolutie (curl exit 6); aanvullende downloadpoging mislukte eveneens. Geen 429 ontvangen.
+- 60 MP3-bestanden byte-identiek met vorige 4.0 en zonder FFmpeg-decodeerfouten. Alle lokale verwijzingen bestaan; 128 bekende bronnen zonder lokaal bestand, 210 nog zonder bron, totaal 398.
+- Alle JavaScript-bestanden syntactisch gecontroleerd; alleen audio-index en documentatie gewijzigd. Geen nieuwe browsertest, geen nieuwe websitepublicatie.
+
+
+Lesupdate 20 december 2026
+- De nieuwste Library-versies 4.0 (versie 1) en 3.0 opnieuw opgehaald en vergeleken. Alle 60 MP3-bestanden, vier oorspronkelijke les-/taal-JavaScriptbestanden, het logo, sAAm en alle audiomanifests byte-identiek met de nieuwste 4.0; 3.0 bevat geen aanvullende MP3's. Alle 60 opnieuw technisch gedecodeerd met FFmpeg zonder fouten; 34 lokale woordverwijzingen en 26 alfabetbestanden bestaan. Geen nieuwe opnames in deze lesupdate.
+- 39 extra woordenboekrijen (254 totaal), 107 unieke vertaalde titels voor 108 nieuwe inhoudelijke lessen en de bestaande 12 herhalingstitels; alle 120 nieuwe lessen hebben een titel in alle 13 talen. Alle voorbeeldkaarten van modules 4–15 hebben beschikbare betekenissen in de 12 andere talen; onderscheid tussen bord (eetbord / informatiebord), leestekens en verschillende taalbestanden gecontroleerd. De nieuwe vertalingen zijn conceptvertalingen, niet door moedertaalsprekers gevalideerd. Afzonderlijke Nederlandse uitleg- en vraagzinnen zijn niet integraal vertaald.
+- 29 interactieve woordvolgorde-opdrachten, waarvan 11 in cumulatieve toetsen herhaald; 40 vragenpoolitems erbij, totaal 1.345. Geen nieuwe audio-afhankelijke vragen. Dode browserstemlogica verwijderd.
+- Alle JavaScript-bestanden syntactisch gecontroleerd. Chromium: directe file- en HTTP-navigatie geblokkeerd (ERR_BLOCKED_BY_ADMINISTRATOR), daarom lokaal ingeladen HTML/CSS/JS met een testopslag en de afbeeldingen inline; geen publicatie of echte GitHub Pages-test.
+- In het testharnas: 15 modules, 146 lessen, 13 talen, 2.301 uitlegpaginaweergaven, 13 hoofdmenu's, 934 beschikbare Nederlandse vragen, 2.232 extra oefenvraagweergaven in de 12 andere talen (eerste vraag per les plus woordvolgorde-opdrachten). Geen JavaScript-fouten of gemeten card/sidebar-overflow bij 1000 x 500. Alle beschikbare Nederlandse vragen doorlopen met het juiste antwoord; alle 146 lesscores op 100% in het testgeheugen. Afzonderlijke foutantwoordcontrole geslaagd. Alle 40 woordvolgordevragen via de werkelijke klikknoppen opgebouwd en gecontroleerd; 40 ongedaanmaakacties gecontroleerd. De volledige pool van niet-Nederlandse vraagweergaven is niet exhaustief gerenderd.
+- Mobiel 390 x 844: 155 representatieve menu- en lesweergaven in vijf talen, geen horizontale scroll. Desktop- en mobiele screenshots handmatig bekeken. Geen echte browseraudio of herladen van fysieke browseropslag getest.
+- De audiodekking blijft 60/398; 128 bronvermeldingen zonder lokaal bestand, 210 nog zonder bekende bron. De audio-opvolgtaak blijft nodig. Geen synthetische stem of streaming. Inhoudelijke NT2- en moedertaalcontrole en de praktijkproef met studenten blijven open.
+
+Aanvullende audio-update 20 december 2026
+- Nieuwste Library 4.0 (versie 2) en 3.0 vergeleken: alle 60 MP3-bestanden behouden en byte-identiek met beide archieven; geen extra MP3 in 3.0. Alle 60 bestanden met FFmpeg zonder fouten gedecodeerd; lokale verwijzingen bestaan.
+- Tien nieuwe bronpagina’s gecontroleerd op beschrijving, maker, licentie, versiehistorie en bestandslink: aankomst, aardappel, appel, auto, bed, vader, koffie, les, wij, datum. Geen nieuwe audiobytes ontvangen of uitspraak op gehoor gecontroleerd. DNS-fout (curl exit 6), tweede downloadpoging mislukt; geen HTTP 429 ontvangen.
+- 398 unieke audiobehoeften: 60 lokaal, 138 bron bekend maar bestand ontbreekt, 200 nog zonder bron. 172 woord-/zinbronvermeldingen.
+- Node-syntaxiscontrole voor alle JS geslaagd. Alle bestanden buiten de zes audio-index-/documentatiebestanden byte-identiek met versie 2, dus ook alle 146 lessen, 254 woordenboekrijen, taalkeuzes, layout, logo, sAAm en voortgangslogica behouden. Geen nieuwe browsertest of websitepublicatie.
+
+Audio-update 03, 20 december 2026
+- Library-versie 4.0 (versie 3) en 3.0 vergeleken; alle 60 MP3-bestanden byte-identiek met 3.0, alle 60 gedecodeerd met FFmpeg zonder fouten. Alle lokale verwijzingen bestaan.
+- Curl exit 6 (DNS-resolutie upload.wikimedia.org), afzonderlijke downloadtool eveneens mislukt; geen HTTP 429 ontvangen. Geen nieuwe audio gedownload of beluisterd.
+- Drie nieuwe bronvermeldingen: april, februari, banaan. Beschrijving, auteur, licentie volgens geïndexeerde Commons-pagina; directe URL afgeleid van bestandsnaam, niet succesvol getest. Hoofd, keuken, broer uitsluitend zoekkandidaten. Voor ik ben sAAm, ik leer, ik leer Nederlands, ik lees nog geen passende bron gevonden.
+- 60 lokaal, 141 bronmetadata bekend zonder bestand, 197 zonder geverifieerde bron (398 totaal); 175 bronvermeldingen voor woorden/zinnen. Alle JS-bestanden syntactisch gecontroleerd. Geen browserhertest of publicatie.
+
+Module 02 – praktijkupdate
+- 8 extra dialoogpagina's, 17 extra vragen (8 woordvolgorde-opdrachten), 146 bestaande lessen behouden.
+- JavaScript-testharnas: 104 nieuwe dialoogweergaven (8 × 13 talen), 1.560 antwoorden in oefen- en toetsmodus, 208 woordvolgorde-antwoorden via klikhandlers, telkens ook ongedaan maken gecontroleerd. Alle acht lesscores behaald; foutantwoord controle geslaagd. Alle gesprekregels hebben een vertaling in de 12 ondersteuningstalen. De 17 afspeelbare spreekbeurten verwijzen naar bestaande lokale bestanden; 9 zijn tekst-only.
+- Geen nieuwe audiobestanden. Geen nieuwe audio op gehoor getoetst; conceptvertalingen niet door moedertaalsprekers gevalideerd. De Chromium-binary ontbreekt in deze testomgeving, dus geen daadwerkelijke desktop/mobiele rendercontrole van de nieuwe dialoogpagina's. Geen GitHub Pages-publicatie.

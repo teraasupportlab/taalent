@@ -54,3 +54,99 @@
   .samples[data-count="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
   .samples[data-count="7"] .sample-word,.samples[data-count="8"] .sample-word{font-size:26px}
 }
+
+/* V1.7 — grotere, herkenbare hoofdmenukaarten. */
+.module{gap:4px;padding:8px 10px}
+.module .emoji{font-size:30px;line-height:1}
+.module .num{font-size:13px;padding:4px 7px}
+.module strong{font-size:16px;line-height:1.12;letter-spacing:-.15px}
+.module small{font-size:12px;line-height:1.15}
+.module .soon{font-size:10px;line-height:1.1}
+.module .topline{gap:8px}
+.sectionhead h1{font-size:24px}
+@media(min-width:1000px){.module{padding:5px 8px;gap:3px}.module .emoji{font-size:27px}.module strong{font-size:15px}.module small{font-size:11px}}
+@media(max-width:999px){.module{min-height:120px}.module .emoji{font-size:31px}}
+@media(min-width:1000px){
+  .module .soon{position:absolute;right:7px;top:7px;max-width:83px;text-align:right;font-size:9px;line-height:1.02;overflow-wrap:anywhere}
+  .module .topline{padding-right:78px;min-height:27px}
+  .module{justify-content:flex-start;padding-top:7px}
+}
+/* Module 02: larger phrase cards and speaking prompts. */
+.module2 .samples .sample-word{font-size:26px;overflow-wrap:anywhere}
+.module2 .samples .sample-word.sample-long{font-size:20px;line-height:1.05}
+.module2 .sample .sample-picture{font-size:28px}
+.module2 .choice{font-size:20px;min-height:44px}
+.module2 .prompt{font-size:26px}
+.module2 .sample-static{cursor:default;border:1px dashed #b6c8af;background:#f4f7ef}
+.sample-role{font-size:11px;font-weight:800;letter-spacing:.5px;color:#52714e}
+.dialogue-prompt{background:#e5efde;border-left:4px solid #78b619;border-radius:8px;padding:8px 11px}
+.dialogue-prompt small{display:block;color:#50714c;font-size:12px}
+.module2 .samples[data-count="5"] .sample-word{font-size:22px}
+@media(min-width:1000px){.module2 .lessoncard{gap:5px;padding:8px 13px}.module2 .sample{gap:2px;padding:6px 3px}.module2 .sample .sample-picture{font-size:24px}.module2 .sample .sample-gloss{font-size:11px}.module2 .samples[data-count="4"] .sample-word.sample-long{font-size:18px}}
+
+/* Module 03: large numbers, actual color swatches, and geometric figures. */
+.module3 .sample{gap:4px;padding-top:6px;padding-bottom:6px;min-height:84px}
+.module3 .sample-word{font-size:25px;overflow-wrap:anywhere}
+.module3 .samples[data-count="5"] .sample-word,.module3 .samples[data-count="6"] .sample-word{font-size:19px;line-height:1.04}
+.module3 .sample-word.sample-long{font-size:19px;overflow-wrap:anywhere}
+.number-visual{display:block;color:#07402d;font-size:43px;line-height:1;font-weight:900;letter-spacing:-1px}
+.color-visual{display:block;width:94%;height:51px;border-radius:7px;background:var(--swatch);border:1px solid #082b2652}
+.shape-wrap{display:flex;align-items:center;justify-content:center;height:56px;width:100%}
+.shape-visual{display:block;background:#19733d;width:49px;height:49px}
+.shape-cirkel{border-radius:50%}
+.shape-vierkant{border-radius:0}
+.shape-driehoek{clip-path:polygon(50% 0,100% 100%,0 100%)}
+.shape-rechthoek{width:77px;height:45px}
+.shape-ovaal{border-radius:50%;width:77px;height:42px}
+.shape-ster{clip-path:polygon(50% 0%,61% 35%,98% 35%,68% 57%,79% 94%,50% 71%,21% 94%,32% 57%,2% 35%,39% 35%)}
+.dot-visual{display:flex;justify-content:center;align-items:center;gap:8px;flex-wrap:wrap;max-width:225px;margin:0 auto}
+.dot-visual i{width:22px;height:22px;display:block;background:#16794d;border-radius:50%}
+.module3 .prompt:has(.number-visual),.module3 .prompt:has(.color-visual),.module3 .prompt:has(.shape-wrap),.module3 .prompt:has(.dot-visual){width:100%;text-align:center;display:flex;justify-content:center;align-items:center;min-height:70px}
+.module3 .prompt .number-visual{font-size:63px}
+.module3 .prompt .color-visual{width:180px;height:65px}
+.module3 .prompt .shape-wrap{height:68px;width:135px}
+.module3 .prompt .shape-visual{transform:scale(1.25)}
+.module3 .choice{font-size:20px;min-height:41px;padding:7px}
+@media(min-width:1000px){.module3 .lessoncard{gap:5px;padding:8px 13px}.module3 .sample .sample-gloss{font-size:11px}.module3 .sample .number-visual{font-size:42px}}
+@media(max-width:999px){.module3 .sample{min-height:108px}.module3 .sample-word{font-size:23px}.module3 .color-visual{height:60px}}
+/* TAAIent 4 — large illustrations and dense lesson navigation, without desktop scroll. */
+.audio-indicator{font-size:11px;font-weight:800;color:#39750e;line-height:1}.audio-indicator.unavailable{opacity:.55}.audio:disabled{opacity:.45;cursor:default}.audio-status{font-size:12px;align-self:center;color:#8a591e}.question-gloss{display:block;font-size:15px;line-height:1.15;font-weight:650;color:#537b43;margin-top:3px}.extended-module .sample{min-height:110px;gap:4px;padding:8px 4px;justify-content:center}.extended-module .sample-word{font-size:28px;overflow-wrap:anywhere;line-height:1.05}.extended-module .sample-word.sample-long{font-size:21px}.extended-module .sample .sample-picture{font-size:42px;line-height:1.1}.extended-module .sample .sample-gloss{font-size:13px;overflow-wrap:anywhere}.extended-module .sample .sample-hint{font-size:24px}.extended-module .lessoncard h2{font-size:20px}.extended-module .prompt{font-size:24px;overflow-wrap:anywhere}.extended-module .choice{font-size:17px;padding:8px}.extended-module .lessoncard .translation{font-size:12px;line-height:1.25}.extended-module .lessoncard p{font-size:15px;line-height:1.25}.extended-module .sidebar h2{font-size:13px;line-height:1.1}.extended-module .sidebar{gap:2px}.extended-module .lessonlink{min-height:25px;padding:4px 5px;line-height:1.05}.extended-module .lessonlabel{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.extended-module .lessoncard .audio-source{font-size:10px;line-height:1}
+@media(min-width:1000px){.extended-module .lessoncard{padding:9px 13px;gap:5px}.extended-module .sidebar{padding:8px}.extended-module .sample{min-height:100px}.extended-module .sample .sample-picture{font-size:40px}.extended-module .lessoncard .translation{padding:4px 8px}.extended-module .samples[data-count="4"] .sample-word{font-size:24px}.extended-module .samples[data-count="4"] .sample-word.sample-long{font-size:19px}}
+@media(max-width:999px){.extended-module .sidebar{gap:3px}.extended-module .lessonlink{min-height:34px}.extended-module .samples{grid-template-columns:repeat(2,minmax(0,1fr))}.extended-module .sample{min-height:128px}.extended-module .lessoncard .translation{font-size:14px}.extended-module .sample-word{font-size:25px}}
+.sample{position:relative}.sample .audio-indicator{position:absolute;right:5px;bottom:4px;font-size:10px}.sample-static{cursor:default}.listenrow .audio-source{align-self:center;margin-left:auto;max-width:205px;text-align:right;font-size:10px;line-height:1.05}.listenrow{align-items:center}.extended-module .sample{padding-bottom:12px}.audio-status{white-space:nowrap}
+@media(min-width:1000px){
+ .lessoncard.compact-a{gap:4px;padding-top:7px;padding-bottom:7px}.compact-a .sample{min-height:0;padding-top:4px;padding-bottom:7px;gap:2px}.compact-a .translation{padding-top:3px;padding-bottom:3px}.compact-a .listenrow{gap:4px}.compact-a .audio{padding:5px 8px}
+ .lessoncard.compact-b{gap:3px;padding-top:5px;padding-bottom:5px}.compact-b .sample-picture{font-size:30px!important}.compact-b .sample .sample-gloss{font-size:11px;line-height:1.06}.compact-b .sample-word{font-size:24px}.compact-b .sample-word.sample-long{font-size:18px}.compact-b .translation{font-size:11px;line-height:1.17}.compact-b .lessoncard p,.lessoncard.compact-b p{font-size:13px;line-height:1.2}.compact-b .audio{padding:4px 8px}
+ .lessoncard.compact-c{gap:2px}.compact-c .sample .sample-picture{font-size:25px!important}.compact-c .sample .sample-hint{font-size:13px}.compact-c .sample{padding:3px 3px 6px}.compact-c .sample-word{font-size:21px!important}.compact-c .sample-word.sample-long{font-size:16px!important}.compact-c .translation{font-size:10.5px;line-height:1.12}.compact-c h2{font-size:17px}.compact-c .number-visual{font-size:33px!important}.compact-c .shape-wrap,.compact-c .color-visual{max-height:42px}.compact-c .choice{padding:6px;min-height:34px}
+}
+/* Keep the Dutch menu headings and large icons prominent. */
+@media(min-width:1000px){.module .emoji{font-size:34px}.module .topline{min-height:34px}.module strong{font-size:16px;line-height:1.08}.module small{font-size:11px;line-height:1.08}.module.menu-compact .emoji{font-size:27px}.module.menu-compact .topline{min-height:27px}.module.menu-compact strong{font-size:15px}.module.menu-compact small{font-size:10px}}
+/* Word-order exercise: selectable word chips and an editable sentence. */
+.order-exercise{display:flex;flex-direction:column;gap:8px;align-items:flex-start;width:100%;min-width:0}
+.order-sentence,.order-pool{display:flex;flex-wrap:wrap;align-items:center;gap:5px;width:100%;min-width:0}
+.order-sentence{min-height:44px;background:#f0f7e9;border:1px dashed #6b8c5c;border-radius:8px;padding:5px}
+.order-placeholder{font-size:14px;color:#52714c;line-height:1.2;padding:3px}
+.order-token{border:1px solid #aac09e;background:#fff;color:#123b2b;border-radius:7px;padding:5px 9px;min-height:32px;font-size:17px;font-weight:700;line-height:1.1}
+.order-token.placed{background:#d7e8cb;border-color:#76a25f}
+.order-pool .order-token:disabled{opacity:.3}
+.order-sentence .order-token:disabled{opacity:1}
+.order-check{font-size:14px;padding:6px 12px;min-height:34px}
+@media(min-width:1000px){.compact-a .order-exercise,.compact-b .order-exercise,.compact-c .order-exercise{gap:4px}.compact-b .order-token,.compact-c .order-token{font-size:15px;min-height:26px;padding:4px 6px}.compact-b .order-sentence,.compact-c .order-sentence{min-height:34px}}
+@media(max-width:999px){.order-token{min-height:44px;padding:7px 10px}.order-sentence{min-height:56px}.order-check{min-height:44px}}
+
+/* Module 02: compact, readable paired role-play. */
+.dialogue-card .rolelines{display:grid;gap:4px;min-width:0}
+.roleline{display:flex;align-items:center;gap:9px;padding:5px 9px;border-radius:10px;border:1px solid #d5e0d1;background:#eef5e5}
+.roleline.you-line{background:#fff;border-color:#cddacf;margin-left:24px}
+.roleline.saam-line{margin-right:24px}
+.role-avatar{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:50%;overflow:hidden;background:#dcecd0;font-size:19px}
+.role-avatar img{width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.role-body{flex:1;min-width:0;display:grid;grid-template-columns:70px 1fr;align-items:center;column-gap:5px}
+.role-body b{font-size:11px;color:#52714e;overflow-wrap:anywhere}
+.role-body strong{font-size:17px;line-height:1.12;overflow-wrap:anywhere}
+.role-body small{grid-column:2;font-size:11px;line-height:1.12;color:#52714e;overflow-wrap:anywhere}
+.role-audio{min-width:32px;padding:5px 8px;flex-shrink:0}
+.role-silent{font-size:13px;opacity:.6;flex:0 0 32px;text-align:center}
+.dialogue-card .listenrow{min-height:12px}
+@media(min-width:1000px){.dialogue-card .roleline{padding:3px 7px;gap:7px}.dialogue-card .role-avatar{flex-basis:28px;height:28px}.dialogue-card .role-body strong{font-size:16px}.dialogue-card .rolelines{gap:3px}.dialogue-card .role-body small{font-size:10.5px}}
+@media(max-width:600px){.roleline.you-line{margin-left:10px}.roleline.saam-line{margin-right:10px}.role-body{grid-template-columns:1fr}.role-body small{grid-column:1}.role-body strong{font-size:16px}.role-body b{font-size:12px}}
