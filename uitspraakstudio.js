@@ -1,6 +1,7 @@
 'use strict';
 const $=id=>document.getElementById(id);
-const STORE='taalent-uitspraakstudio-v1';
+// New local revision: preserve the old review separately.
+const STORE='taalent-uitspraakstudio-v2-vrouwelijke-stem';
 const targets=studioTargets;
 const keys=new Set(targets.map(t=>t.key));
 const synth=window.speechSynthesis;
