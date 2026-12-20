@@ -1,0 +1,32 @@
+#13
+1|Ik heet Sam.
+2|Wij lezen een boek.
+3|Ik ben student.
+4|Wij hebben een fiets.
+5|Jij leest een boek.
+6|Dat is de stoel.
+7|Ik koop een pen.
+8|Ik heb twee boeken.
+9|Ik heb geen fiets.
+10|Ik werk op maandag.
+11|Heb jij een pen?
+#14
+1|Goedemorgen, hoe gaat het?
+2|Ik heet Sam.
+3|Het gaat goed.
+4|Kun je mij helpen?
+5|Kun je langzamer praten?
+6|Hallo, met Sam.
+7|Morgen om tien uur is goed.
+8|Hoeveel kost dit?
+9|Kun je dat nog een keer uitleggen?
+10|Wat kan ik nu doen?
+11|Tot morgen, fijne dag!
+#15
+3|Ik lees een boek.
+4|Sam woont in Nederland.
+5|Hoe heet je?
+7|De les begint om negen uur.
+8|Ik ben vandaag ziek.
+10|Eerst opslaan, daarna sluiten.
+11|Ik kom morgen niet.

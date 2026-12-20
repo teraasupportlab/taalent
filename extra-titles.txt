@@ -1,0 +1,107 @@
+Dagen van de week 1|Дні тижня 1|أيام الأسبوع 1|Days of the week 1|Dni tygodnia 1|Haftanın günleri 1|Maalmaha toddobaadka 1|መዓልታት ሰሙን 1|روزهای هفته ۱|روزهای هفته ۱|Días de la semana 1|يام السيمانة 1|Ugedage 1
+Dagen van de week 2|Дні тижня 2|أيام الأسبوع 2|Days of the week 2|Dni tygodnia 2|Haftanın günleri 2|Maalmaha toddobaadka 2|መዓልታት ሰሙን 2|روزهای هفته ۲|روزهای هفته ۲|Días de la semana 2|يام السيمانة 2|Ugedage 2
+Vandaag en morgen|Сьогодні й завтра|اليوم وغدًا|Today and tomorrow|Dziś i jutro|Bugün ve yarın|Maanta iyo berri|ሎሚን ጽባሕን|امروز و فردا|امروز و فردا|Hoy y mañana|اليوم وغدا|I dag og i morgen
+Maanden 1|Місяці 1|الشهور 1|Months 1|Miesiące 1|Aylar 1|Bilaha 1|ኣዋርሕ 1|ماه‌ها ۱|ماه‌ها ۱|Meses 1|الشهور 1|Måneder 1
+Maanden 2|Місяці 2|الشهور 2|Months 2|Miesiące 2|Aylar 2|Bilaha 2|ኣዋርሕ 2|ماه‌ها ۲|ماه‌ها ۲|Meses 2|الشهور 2|Måneder 2
+Maanden 3|Місяці 3|الشهور 3|Months 3|Miesiące 3|Aylar 3|Bilaha 3|ኣዋርሕ 3|ماه‌ها ۳|ماه‌ها ۳|Meses 3|الشهور 3|Måneder 3
+Klokkijken|Котра година?|قراءة الساعة|Telling the time|Odczytywanie godziny|Saati okumak|Akhrinta saacadda|ሰዓት ምንባብ|خواندن ساعت|خواندن ساعت|Leer la hora|قراية الساعة|Læse klokken
+Hoofd en gezicht|Голова й обличчя|الرأس والوجه|Head and face|Głowa i twarz|Baş ve yüz|Madaxa iyo wejiga|ርእስን ገጽን|سر و روی|سر و صورت|Cabeza y cara|الراس والوجه|Hoved og ansigt
+Mond en oren|Рот і вуха|الفم والأذنان|Mouth and ears|Usta i uszy|Ağız ve kulaklar|Afka iyo dhegaha|ኣፍን ኣእዛንን|دهان و گوش‌ها|دهان و گوش‌ها|Boca y orejas|الفم والودنين|Mund og ører
+Armen en handen|Руки й кисті|الذراعان واليدان|Arms and hands|Ramiona i dłonie|Kollar ve eller|Gacmaha iyo calaacalaha|ቀላጽምን ኣእዳውን|بازوها و دست‌ها|بازوها و دست‌ها|Brazos y manos|الدراعين واليدين|Arme og hænder
+Benen en voeten|Ноги й стопи|الساقان والقدمان|Legs and feet|Nogi i stopy|Bacaklar ve ayaklar|Lugaha iyo cagaha|ኣእጋርን ኣሳእን|پاها و قدم‌ها|پاها و کف پاها|Piernas y pies|الرجلين والقدمين|Ben og fødder
+Verzorging|Догляд за собою|العناية الشخصية|Personal care|Pielęgnacja|Kişisel bakım|Daryeelka jirka|ክንክን ነብሲ|مراقبت شخصی|مراقبت شخصی|Cuidado personal|العناية بالنفس|Personlig pleje
+Gezondheid|Здоров'я|الصحة|Health|Zdrowie|Sağlık|Caafimaadka|ጥዕና|صحت|سلامت|Salud|الصحة|Sundhed
+Bij de dokter|У лікаря|عند الطبيب|At the doctor's|U lekarza|Doktorda|Dhakhtarka agtiisa|ኣብ ሓኪም|نزد داکتر|نزد پزشک|En la consulta médica|عند الطبيب|Hos lægen
+Ouders|Батьки|الوالدان|Parents|Rodzice|Ebeveynler|Waalidka|ወለዲ|والدین|والدین|Padres|الوالدين|Forældre
+Broers en zussen|Брати й сестри|الإخوة والأخوات|Brothers and sisters|Bracia i siostry|Erkek ve kız kardeşler|Walaalaha|ኣሕዋት|برادران و خواهران|برادران و خواهران|Hermanos y hermanas|الخوان والخواتات|Brødre og søstre
+Grootouders|Бабуся й дідусь|الأجداد|Grandparents|Dziadkowie|Büyükanne ve büyükbaba|Ayeeyo iyo awoowe|ኣቦሓጎን እኖሓጎን|پدرکلان و مادرکلان|پدربزرگ و مادربزرگ|Abuelos|الجد والجدة|Bedsteforældre
+Andere familie|Інші родичі|أقارب آخرون|Other relatives|Inni krewni|Diğer akrabalar|Qaraabada kale|ካልኦት ኣዝማድ|دیگر اقارب|دیگر خویشاوندان|Otros familiares|العائلة الأخرى|Andre familiemedlemmer
+Vrienden en buren|Друзі й сусіди|الأصدقاء والجيران|Friends and neighbours|Przyjaciele i sąsiedzi|Arkadaşlar ve komşular|Saaxiibbada iyo deriska|ኣዕሩኽን ጎረባብትን|دوستان و همسایه‌ها|دوستان و همسایه‌ها|Amigos y vecinos|الصحاب والجيران|Venner og naboer
+Samen iets doen|Робити щось разом|فعل شيء معًا|Doing something together|Robić coś razem|Birlikte bir şey yapmak|Wax wada qabasho|ብሓባር ነገር ምግባር|با هم کاری کردن|با هم کاری کردن|Hacer algo juntos|نديرو شي حاجة مجموعين|Gøre noget sammen
+Uitnodigen|Запрошувати|الدعوة|Inviting|Zapraszanie|Davet etmek|Casuumaad|ምዕዳም|دعوت کردن|دعوت کردن|Invitar|العزيمة|Invitere
+Ontbijt|Сніданок|الإفطار|Breakfast|Śniadanie|Kahvaltı|Quraac|ቁርሲ|صبحانه|صبحانه|Desayuno|الفطور|Morgenmad
+Fruit|Фрукти|الفاكهة|Fruit|Owoce|Meyve|Miro|ፍረታት|میوه|میوه|Fruta|الفواكه|Frugt
+Groente|Овочі|الخضروات|Vegetables|Warzywa|Sebze|Khudaar|ኣሕምልቲ|سبزیجات|سبزیجات|Verduras|الخضرة|Grøntsager
+Drinken|Напої|المشروبات|Drinks|Napoje|İçecekler|Cabitaan|መስተ|نوشیدنی‌ها|نوشیدنی‌ها|Bebidas|الشرب|Drikkevarer
+Warme dranken|Гарячі напої|المشروبات الساخنة|Hot drinks|Gorące napoje|Sıcak içecekler|Cabitaan kulul|ውዑይ መስተ|نوشیدنی‌های گرم|نوشیدنی‌های گرم|Bebidas calientes|المشروبات السخونين|Varme drikke
+Lunch|Обід|الغداء|Lunch|Lunch|Öğle yemeği|Qado|ምሳሕ|نان چاشت|ناهار|Almuerzo|الغدا|Frokost
+Avondeten|Вечеря|العشاء|Dinner|Kolacja|Akşam yemeği|Casho|ድራር|نان شب|شام|Cena|العشا|Aftensmad
+Aan tafel|За столом|على المائدة|At the table|Przy stole|Sofrada|Miiska cuntada|ኣብ መኣዲ|سر دسترخوان|سر میز غذا|En la mesa|فالطابلة|Ved bordet
+Bestellen en wensen|Замовлення й побажання|الطلب والرغبات|Ordering and requests|Zamówienia i życzenia|Sipariş ve istekler|Dalab iyo rabitaan|ምእዛዝን ድሌታትን|سفارش و خواسته‌ها|سفارش و خواسته‌ها|Pedir y expresar deseos|الطلب والرغبات|Bestilling og ønsker
+Mijn huis|Мій дім|بيتي|My home|Mój dom|Evim|Gurigayga|ገዛይ|خانه‌ام|خانه‌ام|Mi casa|داري|Mit hjem
+Woonkamer|Вітальня|غرفة الجلوس|Living room|Salon|Oturma odası|Qolka fadhiga|ክፍሊ መቐመጢ|اتاق نشیمن|اتاق نشیمن|Sala de estar|الصالون|Stue
+Keuken|Кухня|المطبخ|Kitchen|Kuchnia|Mutfak|Jikada|ክሽነ|آشپزخانه|آشپزخانه|Cocina|الكوزينة|Køkken
+Slaapkamer|Спальня|غرفة النوم|Bedroom|Sypialnia|Yatak odası|Qolka jiifka|መደቀሲ ክፍሊ|اتاق خواب|اتاق خواب|Dormitorio|بيت النعاس|Soveværelse
+Badkamer|Ванна кімната|الحمام|Bathroom|Łazienka|Banyo|Qolka qubeyska|ክፍሊ መሕጸቢ|تشناب و حمام|حمام|Baño|الحمام|Badeværelse
+Binnen en buiten|Усередині й надворі|داخل وخارج|Inside and outside|W środku i na zewnątrz|İçeride ve dışarıda|Gudaha iyo dibadda|ውሽጥን ደገን|داخل و بیرون|داخل و بیرون|Dentro y fuera|الداخل والبرّا|Inde og ude
+Huren en wonen|Оренда й проживання|الإيجار والسكن|Renting and living|Wynajem i mieszkanie|Kiralama ve yaşama|Kiraysiga iyo degganaanshaha|ክራይን መንበሪን|کرایه و زندگی|اجاره و سکونت|Alquilar y vivir|الكرا والسكن|Leje og bo
+In de winkel|У магазині|في المتجر|In the shop|W sklepie|Mağazada|Dukaanka|ኣብ ድኳን|در دکان|در فروشگاه|En la tienda|فالحانوت|I butikken
+Een boodschappenlijst|Список покупок|قائمة التسوق|A shopping list|Lista zakupów|Alışveriş listesi|Liiska wax iibsiga|ዝርዝር ዕድጊ|لیست خرید|فهرست خرید|Lista de compras|ليستة التقدية|Indkøbsliste
+Prijs|Ціна|السعر|Price|Cena|Fiyat|Qiimaha|ዋጋ|قیمت|قیمت|Precio|الثمن|Pris
+Hoeveelheid|Кількість|الكمية|Quantity|Ilość|Miktar|Tirada|መጠን|مقدار|مقدار|Cantidad|الكمية|Mængde
+Aan de kassa|На касі|عند صندوق الدفع|At the checkout|Przy kasie|Kasada|Meesha lacagta lagu bixiyo|ኣብ መኽፈሊ|نزد صندوق|پای صندوق|En la caja|فالكاسة|Ved kassen
+Contant of pinnen|Готівкою чи карткою|نقدًا أو بالبطاقة|Cash or card|Gotówką czy kartą|Nakit veya kart|Lacag caddaan ah ama kaar|ጥረ ገንዘብ ወይ ካርድ|نقد یا کارت|نقد یا کارت|Efectivo o tarjeta|كاش ولا كارط|Kontant eller kort
+Kleding kopen|Купувати одяг|شراء الملابس|Buying clothes|Kupowanie ubrań|Kıyafet almak|Dharka iibsiga|ክዳውንቲ ምግዛእ|خرید لباس|خرید لباس|Comprar ropa|شرا الحوايج|Købe tøj
+Maten en kleuren|Розміри й кольори|المقاسات والألوان|Sizes and colours|Rozmiary i kolory|Bedenler ve renkler|Cabbirrada iyo midabbada|መጠናትን ሕብርታትን|اندازه‌ها و رنگ‌ها|اندازه‌ها و رنگ‌ها|Tallas y colores|القياسات واللوان|Størrelser og farver
+Ruilen|Обмінювати|الاستبدال|Exchanging|Wymiana|Değiştirmek|Beddelid|ምቕያር|تبدیل کردن|تعویض کردن|Cambiar|التبدال|Bytte
+Te voet en op de fiets|Пішки й велосипедом|سيرًا وبالدراجة|Walking and cycling|Pieszo i rowerem|Yürüyerek ve bisikletle|Lug iyo baaskiil|ብእግሪን ብብሽክለታን|پیاده و با بایسکل|پیاده و با دوچرخه|A pie y en bicicleta|على رجليك وبالبيكالة|Til fods og på cykel
+Bus en trein|Автобус і поїзд|الحافلة والقطار|Bus and train|Autobus i pociąg|Otobüs ve tren|Bas iyo tareen|ኣውቶቡስን ባቡርን|بس و قطار|اتوبوس و قطار|Autobús y tren|الطوبيس والطران|Bus og tog
+Auto en taxi|Авто й таксі|السيارة وسيارة الأجرة|Car and taxi|Samochód i taksówka|Araba ve taksi|Baabuur iyo taksi|መኪናን ታክስን|موتر و تاکسی|ماشین و تاکسی|Coche y taxi|الطوموبيل والطاكسي|Bil og taxa
+Station|Станція|المحطة|Station|Dworzec|İstasyon|Saldhigga tareenka|መደበር ባቡር|ایستگاه|ایستگاه|Estación|المحطة|Station
+Kaartje en inchecken|Квиток і реєстрація поїздки|التذكرة وتسجيل الدخول|Ticket and check-in|Bilet i rejestracja|Bilet ve giriş kaydı|Tigidh iyo diiwaangelin|ትኬትን ምዝገባን|تکت و ثبت آغاز سفر|بلیت و ثبت آغاز سفر|Billete y registro|التيكي وتسجيل الدخول|Billet og check ind
+Richtingen|Напрямки|الاتجاهات|Directions|Kierunki|Yönler|Jihooyinka|ኣንፈታት|جهت‌ها|جهت‌ها|Direcciones|الاتجاهات|Retninger
+De weg vragen|Запитати дорогу|السؤال عن الطريق|Asking the way|Pytanie o drogę|Yol sormak|Waddo weydiin|መንገዲ ምሕታት|پرسیدن راه|پرسیدن راه|Preguntar por el camino|السؤال على الطريق|Spørge om vej
+Vertrektijd|Час відправлення|وقت المغادرة|Departure time|Godzina odjazdu|Kalkış saati|Waqtiga bixitaanka|ሰዓት መበገሲ|وقت حرکت|زمان حرکت|Hora de salida|وقت الانطلاق|Afgangstid
+Vertraging|Затримка|التأخير|Delay|Opóźnienie|Gecikme|Dib u dhac|ምድንጓይ|تأخیر|تأخیر|Retraso|التأخير|Forsinkelse
+Het schoolgebouw|Будівля школи|مبنى المدرسة|School building|Budynek szkoły|Okul binası|Dhismaha dugsiga|ህንጻ ቤት ትምህርቲ|ساختمان مکتب|ساختمان مدرسه|Edificio escolar|بناية المدرسة|Skolebygning
+Schoolspullen|Шкільне приладдя|الأدوات المدرسية|School supplies|Przybory szkolne|Okul malzemeleri|Qalabka dugsiga|ናውቲ ቤት ትምህርቲ|وسایل مکتب|وسایل مدرسه|Material escolar|لوازم المدرسة|Skoleudstyr
+Docent en student|Викладач і студент|المعلم والطالب|Teacher and student|Nauczyciel i uczeń|Öğretmen ve öğrenci|Macallin iyo arday|መምህርን ተማሃራይን|استاد و شاگرد|معلم و دانش‌آموز|Docente y estudiante|الأستاذ والطالب|Lærer og elev
+Rooster|Розклад|الجدول الدراسي|Timetable|Plan zajęć|Ders programı|Jadwalka casharrada|መደብ ትምህርቲ|تقسیم اوقات|برنامه درسی|Horario|جدول القراية|Skema
+Instructies|Інструкції|التعليمات|Instructions|Instrukcje|Talimatlar|Tilmaamaha|መምርሒታት|رهنمودها|دستورالعمل‌ها|Instrucciones|التعليمات|Instruktioner
+Vragen stellen|Ставити запитання|طرح الأسئلة|Asking questions|Zadawanie pytań|Soru sormak|Su'aalo weydiin|ሕቶታት ምሕታት|سوال پرسیدن|سؤال پرسیدن|Hacer preguntas|طرح السؤالات|Stille spørgsmål
+Computer op school|Комп'ютер у школі|الحاسوب في المدرسة|Computer at school|Komputer w szkole|Okulda bilgisayar|Kombiyuutarka dugsiga|ኮምፒተር ኣብ ቤት ትምህርቲ|کمپیوتر در مکتب|رایانه در مدرسه|Ordenador en la escuela|الكمبيوتر فالمدرسة|Computer i skolen
+Samenwerken|Співпраця|التعاون|Working together|Współpraca|Birlikte çalışmak|Wada shaqayn|ምትሕብባር|همکاری|همکاری|Colaborar|الخدمة مجموعين|Samarbejde
+Afmelden|Повідомити про відсутність|الإبلاغ عن الغياب|Reporting absence|Zgłaszanie nieobecności|Devamsızlığı bildirmek|Soo sheeg maqnaanshaha|ዘይምምጻእ ምሕባር|خبر دادن از غیابت|اطلاع دادن غیبت|Avisar de ausencia|الخبار بالغياب|Melde afbud
+Werkplek|Робоче місце|مكان العمل|Workplace|Miejsce pracy|İş yeri|Goobta shaqada|ቦታ ስራሕ|محل کار|محل کار|Lugar de trabajo|بلاصة الخدمة|Arbejdsplads
+Stage|Практика|التدريب العملي|Internship|Praktyka|Staj|Tababar shaqo|ልምምድ ስራሕ|کارآموزی|کارآموزی|Prácticas|الستاج|Praktik
+Werktijden|Робочий час|ساعات العمل|Working hours|Godziny pracy|Çalışma saatleri|Saacadaha shaqada|ሰዓታት ስራሕ|اوقات کار|ساعات کار|Horario de trabajo|أوقات الخدمة|Arbejdstider
+Werkinstructies|Робочі інструкції|تعليمات العمل|Work instructions|Instrukcje pracy|İş talimatları|Tilmaamaha shaqada|መምርሒታት ስራሕ|رهنمودهای کار|دستورالعمل‌های کار|Instrucciones de trabajo|تعليمات الخدمة|Arbejdsinstruktioner
+Gereedschap|Інструменти|الأدوات|Tools|Narzędzia|Aletler|Qalabka shaqada|መሳርሒታት|ابزار|ابزار|Herramientas|أدوات الخدمة|Værktøj
+Veilig werken|Безпечна робота|العمل بأمان|Working safely|Bezpieczna praca|Güvenli çalışmak|Si ammaan ah u shaqaynta|ብውሕስነት ምስራሕ|کار مصون|کار ایمن|Trabajar con seguridad|الخدمة بأمان|Arbejde sikkert
+ICT op het werk|ІКТ на роботі|تقنية المعلومات في العمل|IT at work|IT w pracy|İş yerinde bilişim|ICT-ga shaqada|ICT ኣብ ስራሕ|تکنالوژی معلوماتی در کار|فناوری اطلاعات در کار|Informática en el trabajo|المعلوميات فالخدمة|IT på arbejdet
+Een probleem melden|Повідомити про проблему|الإبلاغ عن مشكلة|Reporting a problem|Zgłaszanie problemu|Sorun bildirmek|Soo sheeg dhibaato|ጸገም ምሕባር|گزارش مشکل|گزارش مشکل|Informar de un problema|الخبار بمشكل|Melde et problem
+Klant helpen|Допомогти клієнту|مساعدة العميل|Helping a customer|Pomoc klientowi|Müşteriye yardım etmek|Caawinta macmiilka|ዓሚል ምሕጋዝ|کمک به مشتری|کمک به مشتری|Ayudar al cliente|عاون الزبون|Hjælpe en kunde
+Pauze|Перерва|استراحة|Break|Przerwa|Mola|Nasasho|ዕረፍቲ|وقفه|استراحت|Descanso|الراحة|Pause
+Dienst afronden|Завершення зміни|إنهاء نوبة العمل|Finishing a shift|Zakończenie zmiany|Vardiyayı bitirmek|Dhamaynta shaqada|ስራሕ ምውዳእ|ختم نوبت کاری|پایان شیفت کاری|Terminar el turno|سالي نوبة الخدمة|Afslutte en vagt
+Ik en jij|Я і ти|أنا وأنت|I and you|Ja i ty|Ben ve sen|Aniga iyo adiga|ኣነን ንስኻን|من و تو|من و تو|Yo y tú|أنا ونتا|Jeg og du
+Hij, zij en wij|Він, вона й ми|هو وهي ونحن|He, she and we|On, ona i my|O ve biz|Isaga, iyada iyo annaga|ንሱ፣ ንሳን ንሕናን|او و ما|او و ما|Él, ella y nosotros|هو وهي وحنا|Han, hun og vi
+Zijn|Бути|فعل الكينونة|To be|Być|Olmak|Ahaansho|ምዃን|بودن|بودن|Ser / estar|كان / يكون|At være
+Hebben|Мати|الامتلاك|To have|Mieć|Sahip olmak|Lahaansho|ምህላው|داشتن|داشتن|Tener|عند|At have
+Werkwoorden|Дієслова|الأفعال|Verbs|Czasowniki|Fiiller|Falalka|ግስታት|فعل‌ها|فعل‌ها|Verbos|الأفعال|Udsagnsord
+De en het|Означені артиклі de і het|أداتا التعريف de و het|Definite articles de and het|Rodzajniki de i het|Belirli tanımlıklar de ve het|Qodobada de iyo het|መስተኣምር de ን het ን|حروف تعریف de و het|حروف تعریف de و het|Artículos de y het|أدوات التعريف de و het|Bestemte artikler de og het
+Een|Неозначений артикль een|أداة التنكير een|Indefinite article een|Rodzajnik een|Belirsiz tanımlık een|Qodobka een|መስተኣምር een|حرف تعریف نامعین een|حرف تعریف نامعین een|Artículo indefinido een|أداة التنكير een|Ubestemt artikel een
+Meervoud|Множина|الجمع|Plural|Liczba mnoga|Çoğul|Jamac|ብዙሕ ቁጽሪ|جمع|جمع|Plural|الجمع|Flertal
+Ontkennen|Заперечення|النفي|Negation|Przeczenie|Olumsuzluk|Diidmada|ኣሉታ|منفی ساختن|نفی کردن|Negación|النفي|Nægtelse
+Woordvolgorde|Порядок слів|ترتيب الكلمات|Word order|Szyk wyrazów|Kelime sırası|Kala horraynta erayada|ተርታ ቃላት|ترتیب واژه‌ها|ترتیب واژه‌ها|Orden de las palabras|ترتيب الكلمات|Ordstilling
+Vragen maken|Складати запитання|تكوين الأسئلة|Making questions|Tworzenie pytań|Soru oluşturmak|Samaynta su'aalaha|ሕቶ ምስራሕ|ساختن سوال|ساختن سؤال|Formar preguntas|تكوين السؤالات|Lave spørgsmål
+Begroeten|Вітатися|التحية|Greeting|Powitania|Selamlaşmak|Salaan|ሰላምታ|سلام کردن|سلام کردن|Saludar|السلام|Hilse
+Kennismaken|Знайомитися|التعارف|Getting acquainted|Poznawanie się|Tanışmak|Isbarasho|ምልላይ|آشنایی|آشنایی|Presentarse|التعارف|Lære hinanden at kende
+Hoe gaat het?|Як справи?|كيف حالك؟|How are you?|Jak się masz?|Nasılsın?|Sidee tahay?|ከመይ ኣለኻ?|چطور هستی؟|حالت چطور است؟|¿Cómo estás?|كيف داير؟|Hvordan går det?
+Om hulp vragen|Просити допомоги|طلب المساعدة|Asking for help|Proszenie o pomoc|Yardım istemek|Caawimaad weydiin|ሓገዝ ምሕታት|کمک خواستن|کمک خواستن|Pedir ayuda|طلب المساعدة|Bede om hjælp
+Niet verstaan|Не розуміти|عدم الفهم|Not understanding speech|Nie rozumieć|Anlayamamak|Fahmi waayid|ዘይምርዳእ|نفهمیدن|متوجه نشدن|No entender|ما تفهمش|Ikke forstå
+Aan de telefoon|По телефону|على الهاتف|On the phone|Przez telefon|Telefonda|Taleefanka|ብተሌፎን|در تلفن|پشت تلفن|Por teléfono|فالتليفون|I telefonen
+Een afspraak maken|Домовитися про зустріч|تحديد موعد|Making an appointment|Umawianie spotkania|Randevu almak|Ballan samayn|ቆጸራ ምግባር|وقت گرفتن|قرار گذاشتن|Concertar una cita|دير موعد|Lave en aftale
+Op school|У школі|في المدرسة|At school|W szkole|Okulda|Dugsiga|ኣብ ቤት ትምህርቲ|در مکتب|در مدرسه|En la escuela|فالمدرسة|I skolen
+Op stage|На практиці|في التدريب العملي|At an internship|Na praktyce|Stajda|Tababarka shaqada|ኣብ ልምምድ ስራሕ|در کارآموزی|در کارآموزی|En las prácticas|فالستاج|I praktik
+Beleefd afsluiten|Ввічливо завершити|إنهاء الحديث بأدب|Ending politely|Uprzejme zakończenie|Kibarca bitirmek|Si edeb leh u soo afjar|ብኣኽብሮት ምዝዛም|مؤدبانه ختم کردن|مؤدبانه پایان دادن|Terminar con cortesía|سالي الهضرة بالأدب|Afslutte høfligt
+Woorden lezen|Читати слова|قراءة الكلمات|Reading words|Czytanie słów|Kelime okumak|Akhrinta erayada|ቃላት ምንባብ|خواندن واژه‌ها|خواندن واژه‌ها|Leer palabras|قراية الكلمات|Læse ord
+Letters combineren|Поєднувати літери|دمج الحروف|Combining letters|Łączenie liter|Harfleri birleştirmek|Isku daridda xarfaha|ፊደላት ምውህሃድ|یکجا کردن حروف|ترکیب حروف|Combinar letras|جمع الحروف|Sætte bogstaver sammen
+Korte zinnen lezen|Читати короткі речення|قراءة جمل قصيرة|Reading short sentences|Czytanie krótkich zdań|Kısa cümleleri okumak|Akhrinta jumlado gaagaaban|ሓጸርቲ ምሉእ ሓሳባት ምንባብ|خواندن جمله‌های کوتاه|خواندن جمله‌های کوتاه|Leer frases cortas|قراية جمل قصار|Læse korte sætninger
+Hoofdletters|Великі літери|الحروف الكبيرة|Capital letters|Wielkie litery|Büyük harfler|Xarfaha waaweyn|ዓበይቲ ፊደላት|حروف بزرگ|حروف بزرگ|Mayúsculas|الحروف الكبار|Store bogstaver
+Punt en vraagteken|Крапка й знак питання|النقطة وعلامة الاستفهام|Full stop and question mark|Kropka i znak zapytania|Nokta ve soru işareti|Joogsi iyo calaamad su'aal|ነጥብን ምልክት ሕቶን|نقطه و علامت سوال|نقطه و علامت سؤال|Punto y signo de interrogación|النقطة وعلامة السؤال|Punktum og spørgsmålstegn
+Naam en adres|Ім'я й адреса|الاسم والعنوان|Name and address|Imię i adres|Ad ve adres|Magac iyo cinwaan|ስምን ኣድራሻን|نام و آدرس|نام و نشانی|Nombre y dirección|السمية والعنوان|Navn og adresse
+Een bericht lezen|Читати повідомлення|قراءة رسالة|Reading a message|Czytanie wiadomości|Mesaj okumak|Akhrinta farriin|መልእኽቲ ምንባብ|خواندن پیام|خواندن پیام|Leer un mensaje|قراية ميساج|Læse en besked
+Een kort bericht schrijven|Писати коротке повідомлення|كتابة رسالة قصيرة|Writing a short message|Pisanie krótkiej wiadomości|Kısa mesaj yazmak|Qorista farriin gaaban|ሓጺር መልእኽቲ ምጽሓፍ|نوشتن پیام کوتاه|نوشتن پیام کوتاه|Escribir un mensaje corto|كتابة ميساج قصير|Skrive en kort besked
+Een formulier lezen|Читати бланк|قراءة استمارة|Reading a form|Czytanie formularza|Form okumak|Akhrinta foom|ቅጥዒ ምንባብ|خواندن فورم|خواندن فرم|Leer un formulario|قراية فورمولير|Læse en formular
+Een instructie lezen|Читати інструкцію|قراءة تعليمات|Reading an instruction|Czytanie instrukcji|Talimat okumak|Akhrinta tilmaam|መምርሒ ምንባብ|خواندن رهنمود|خواندن دستورالعمل|Leer una instrucción|قراية تعليمات|Læse en instruktion
+Een korte e-mail|Короткий електронний лист|بريد إلكتروني قصير|A short email|Krótki e-mail|Kısa e-posta|Iimayl gaaban|ሓጺር ኢመይል|ایمیل کوتاه|ایمیل کوتاه|Un correo breve|إيميل قصير|En kort e-mail

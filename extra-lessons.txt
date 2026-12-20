@@ -1,0 +1,120 @@
+#4
+Dagen van de week 1|Een week begint op maandag. Daarna komen dinsdag en woensdag.|maandag~📅1~Monday;dinsdag~📅2~Tuesday;woensdag~📅3~Wednesday|Welke dag komt na maandag?|dinsdag|woensdag|maandag
+Dagen van de week 2|Donderdag en vrijdag zijn meestal werkdagen. Zaterdag en zondag zijn het weekend.|donderdag~📅4~Thursday;vrijdag~📅5~Friday;zaterdag~📅6~Saturday;zondag~📅7~Sunday|Welke dag komt direct voor zaterdag?|vrijdag|donderdag|zondag
+Vandaag en morgen|Vandaag is deze dag. Morgen is de volgende dag. Gisteren was de vorige dag.|vandaag~📅~today;morgen~➡️~tomorrow;gisteren~⬅️~yesterday|Vandaag is dinsdag. Welke dag is morgen?|woensdag|maandag|vrijdag
+Maanden 1|Een jaar heeft twaalf maanden. Januari is de eerste maand.|januari~❄️1~January;februari~❄️2~February;maart~🌱3~March;april~🌷4~April|Welke maand komt na februari?|maart|april|januari
+Maanden 2|Na april komen mei, juni, juli en augustus.|mei~🌷5~May;juni~☀️6~June;juli~☀️7~July;augustus~☀️8~August|Welke maand komt na juni?|juli|mei|augustus
+Maanden 3|September, oktober, november en december sluiten het jaar af.|september~🍂9~September;oktober~🍂10~October;november~🍂11~November;december~❄️12~December|Welke maand is de laatste maand van het jaar?|december|oktober|september
+Klokkijken|Een uur heeft zestig minuten. 08:00 zeg je als acht uur. 09:00 is negen uur.|acht~@number:8~eight;negen~@number:9~nine;uur~🕐~hour;minuut~⏱️~minute|Je afspraak is om 08:00. Hoe laat is dat?|acht uur|negen uur|tien uur
+#5
+Hoofd en gezicht|Je hoofd zit boven je nek. Met je ogen kijk je en met je neus ruik je.|hoofd~🙂~head;oog~👁️~eye;neus~👃~nose|Waarmee ruik je?|neus|oog|hoofd
+Mond en oren|Met je mond praat je. Met je oren hoor je. Met je tanden kauw je.|mond~👄~mouth;oor~👂~ear;tand~🦷~tooth|Waarmee hoor je?|oor|tand|mond
+Armen en handen|Aan je arm zit je hand. Aan je hand zitten vingers.|arm~💪~arm;hand~✋~hand;vinger~☝️~finger|Waarmee wijs je iets aan?|vinger|oor|neus
+Benen en voeten|Met je benen loop je. Je voet zit onder aan je been. Je knie kan buigen.|been~🦵~leg;voet~🦶~foot;knie~🦵~knee|Waar doe je een schoen aan?|voet|hand|oor
+Verzorging|Met zeep was je je handen. Met een borstel verzorg je je haar.|zeep~🧼~soap;borstel~🪮~brush;hand~✋~hand|Wat gebruik je bij het handen wassen?|zeep|borstel|schoen
+Gezondheid|Zeg waar je pijn hebt. Bijvoorbeeld: Ik heb pijn aan mijn been.|pijn~🤕~pain;been~🦵~leg;ziek~🤒~ill|Welke zin zeg je als je je niet goed voelt?|Ik ben ziek.|Ik ben thuis.|Ik ben klaar.
+Bij de dokter|Bij de dokter vertel je rustig wat er aan de hand is. Een afspraak is een afgesproken tijd.|dokter~🩺~doctor;afspraak~📅~appointment;koorts~🌡️~fever|Je voelt je ziek. Bij wie kun je een afspraak maken?|dokter|chauffeur|docent
+#6
+Ouders|Je moeder en vader zijn je ouders. Niet ieder gezin ziet er hetzelfde uit.|moeder~👩~mother;vader~👨~father;ouders~👥~parents|Hoe noem je een moeder en vader samen?|ouders|buren|vrienden
+Broers en zussen|Een broer of zus kan deel zijn van je gezin.|broer~👦~brother;zus~👧~sister;gezin~🏠~family household|Hoe noem je de dochter van je ouders die niet jij bent?|zus|moeder|tante
+Grootouders|De moeder van je ouder is je oma. De vader van je ouder is je opa.|oma~👵~grandmother;opa~👴~grandfather;kleinkind~🧒~grandchild|Hoe noem je de vader van je moeder?|opa|broer|oom
+Andere familie|Een broer van je ouder is je oom. Een zus van je ouder is je tante.|oom~👨~uncle;tante~👩~aunt;familie~👥~family|Hoe noem je de zus van je vader?|tante|oma|zus
+Vrienden en buren|Een vriend is iemand met wie je graag omgaat. Buren wonen dichtbij.|vriend~🤝~friend;buren~🏘️~neighbours;kennis~👋~acquaintance|Wie wonen naast jouw huis?|buren|ouders|docenten
+Samen iets doen|Je kunt samen praten, spelen of wandelen. Samen betekent met elkaar.|praten~🗣️~talk;spelen~⚽~play;wandelen~🚶~walk|Wat doe je als je samen een gesprek hebt?|praten|slapen|zwijgen
+Uitnodigen|Vraag vriendelijk: Kom je ook? Je kunt ja zeggen of beleefd nee zeggen.|kom je ook?~💌~will you come too?;ja~👍~yes;nee~👎~no|Welke reactie is een aanvaarding van de uitnodiging?|Ja, graag.|Nee, bedankt.|Ik kan niet.
+#7
+Ontbijt|Het ontbijt is de eerste maaltijd van de dag. Bijvoorbeeld brood met kaas.|brood~🍞~bread;kaas~🧀~cheese;ei~🥚~egg|Wat kun je op brood leggen?|kaas|water|bord
+Fruit|Fruit kun je eten als tussendoortje. Een appel en banaan zijn fruit.|appel~🍎~apple;banaan~🍌~banana;peer~🍐~pear|Welk woord hoort bij 🍌?|banaan|appel|peer
+Groente|Groenten eet je rauw of bereid. Wortel, tomaat en komkommer zijn voorbeelden.|wortel~🥕~carrot;tomaat~🍅~tomato;komkommer~🥒~cucumber|Welk woord hoort bij 🥕?|wortel|tomaat|komkommer
+Drinken|Als je dorst hebt, drink je iets. Water, sap en melk zijn dranken.|water~💧~water;sap~🧃~juice;melk~🥛~milk|Welke drank komt van een koe?|melk|sap|water
+Warme dranken|Thee en koffie worden vaak warm gedronken. Een kop is een soort beker.|thee~🍵~tea;koffie~☕~coffee;kop~☕~cup|Wat vraag je als je koffie wilt?|Een kop koffie, graag.|Een appel, graag.|Een bord rijst, graag.
+Lunch|De lunch is de maaltijd midden op de dag. Je kunt een boterham of soep eten.|lunch~🕛~lunch;boterham~🥪~sandwich;soep~🥣~soup|Welke maaltijd eet je rond het middaguur?|lunch|ontbijt|avondeten
+Avondeten|Rijst, aardappelen en vis kunnen deel zijn van een warme maaltijd.|rijst~🍚~rice;aardappel~🥔~potato;vis~🐟~fish|Welk woord hoort bij 🐟?|vis|rijst|aardappel
+Aan tafel|Je eet van een bord. Een lepel gebruik je voor soep. Je drinkt uit een glas.|bord~🍽️~plate;lepel~🥄~spoon;glas~🥛~glass|Waarmee eet je soep?|lepel|glas|bord
+Bestellen en wensen|Zeg duidelijk wat je wilt eten. Meld een allergie voordat je bestelt.|graag~🙏~please;vegetarisch~🥦~vegetarian;allergie~⚠️~allergy|Welke zin gebruik je als je geen vlees eet?|Ik eet geen vlees.|Ik wil vlees.|Ik eet altijd kip.
+#8
+Mijn huis|Een huis heeft vaak een dak, muren en een deur.|huis~🏠~house;dak~🏠~roof;deur~🚪~door|Waar ga je doorheen als je binnenkomt?|deur|dak|muur
+Woonkamer|In de woonkamer zit je bijvoorbeeld op een stoel of bank. Een lamp geeft licht.|stoel~🪑~chair;bank~🛋️~sofa;lamp~💡~lamp|Wat geeft licht?|lamp|stoel|bank
+Keuken|In de keuken maak je eten. In een koelkast houd je eten koud.|keuken~🍳~kitchen;koelkast~🧊~fridge;pan~🍳~pan|Waar bewaar je melk koud?|koelkast|bed|kast
+Slaapkamer|In de slaapkamer staat vaak een bed. Een kussen ligt op het bed.|bed~🛏️~bed;kussen~🛏️~pillow;deken~🛌~blanket|Waarop leg je je hoofd als je slaapt?|kussen|stoel|pan
+Badkamer|In de badkamer kun je douchen en je tanden poetsen.|douche~🚿~shower;tandenborstel~🪥~toothbrush;zeep~🧼~soap|Waarmee poets je je tanden?|tandenborstel|zeep|handdoek
+Binnen en buiten|Binnen ben je in het gebouw. Buiten ben je niet in het gebouw.|binnen~🏠~inside;buiten~🌳~outside;raam~🪟~window|Je staat in de tuin. Waar ben je?|buiten|binnen|boven
+Huren en wonen|Wie een huurhuis heeft, betaalt meestal elke maand huur. Een adres vertelt waar je woont.|huur~💶~rent;adres~📍~address;huis~🏠~house|Wat betaal je om een huurwoning te gebruiken?|huur|loon|boodschappen
+#9
+In de winkel|In een winkel koop je producten. In een supermarkt vind je veel levensmiddelen.|winkel~🏬~shop;supermarkt~🛒~supermarket;mandje~🧺~basket|Waar koop je meestal melk en brood?|supermarkt|school|station
+Een boodschappenlijst|Schrijf op wat je nodig hebt. Zo vergeet je minder snel iets.|lijst~📝~list;brood~🍞~bread;kaas~🧀~cheese|Op je lijst staat kaas. Wat moet je kopen?|kaas|melk|rijst
+Prijs|Op een prijskaartje staat hoeveel iets kost. Euro is onze munteenheid.|euro~💶~euro;prijs~🏷️~price;goedkoop~🏷️~cheap|Een appel kost €1. Welke prijs hoort erbij?|één euro|tien euro|vijf euro
+Hoeveelheid|Een kilo is duizend gram. Je kunt ook een aantal stuks kopen.|kilo~⚖️~kilogram;gram~⚖️~gram;stuk~1️⃣~piece|Wat is hetzelfde als 1000 gram?|één kilo|één euro|één liter
+Aan de kassa|Bij de kassa betaal je. De kassabon laat zien wat je hebt gekocht.|kassa~🛒~checkout;bon~🧾~receipt;betalen~💳~pay|Wat krijg je vaak na het betalen?|bon|kaartje voor de trein|rooster
+Contant of pinnen|Contant betalen is betalen met munten of briefgeld. Pinnen doe je met een betaalpas.|munt~🪙~coin;pas~💳~card;pinnen~💳~pay by card|Hoe betaal je met een bankpas?|pinnen|wegen|lopen
+Kleding kopen|Een broek draag je aan je benen. Een schoen draag je aan je voet.|broek~👖~trousers;shirt~👕~shirt;schoen~👟~shoe|Wat trek je aan je voet aan?|schoen|broek|shirt
+Maten en kleuren|Kleding heeft een maat en een kleur. Vraag of je iets mag passen.|maat~📏~size;rood~@color:rood~red;blauw~@color:blauw~blue|Welke vraag stel je als je wilt proberen of een broek past?|Mag ik deze passen?|Hoe laat vertrekt de trein?|Waar woon je?
+Ruilen|Vraag in de winkel naar de regels als je iets wilt ruilen of terugbrengen.|ruilen~🔄~exchange;bon~🧾~receipt;winkel~🏬~shop|Wat neem je vaak mee als je iets wilt ruilen?|bon|paspoort|schoolboek
+#10
+Te voet en op de fiets|Te voet betekent lopen. Op de fiets gebruik je de pedalen.|lopen~🚶~walk;fiets~🚲~bicycle;weg~🛣️~road|Welk vervoermiddel heeft pedalen?|fiets|trein|bus
+Bus en trein|Een bus rijdt over de weg. Een trein rijdt over rails.|bus~🚌~bus;trein~🚆~train;halte~🚏~stop|Waar wacht je op de bus?|halte|keuken|klaslokaal
+Auto en taxi|Een taxi brengt je tegen betaling naar een bestemming.|auto~🚗~car;taxi~🚕~taxi;chauffeur~🧑‍✈️~driver|Wie bestuurt een taxi?|chauffeur|dokter|docent
+Station|Op een station kun je vaak in de trein stappen. Een perron is de plek langs het spoor.|station~🚉~station;perron~🚆~platform;spoor~🛤️~track|Waar wacht je op de trein op het station?|perron|kassa van de supermarkt|tuin
+Kaartje en inchecken|Voor veel reizen heb je een geldig vervoerbewijs nodig. Volg de aanwijzingen voor in- en uitchecken.|kaartje~🎫~ticket;inchecken~📲~check in;uitchecken~📲~check out|Wat toon je bij een controle als je met een ticket reist?|kaartje|boodschappenlijst|huisadres
+Richtingen|Links en rechts zijn tegengestelde richtingen. Rechtdoor betekent niet afslaan.|links~⬅️~left;rechts~➡️~right;rechtdoor~⬆️~straight ahead|Welke richting is ⬅️?|links|rechts|rechtdoor
+De weg vragen|Begin beleefd met: Pardon. Vraag daarna waar je heen wilt.|pardon~🙏~excuse me;waar~❓~where;station~🚉~station|Welke vraag helpt je het station te vinden?|Waar is het station?|Hoe heet je?|Wat eet je?
+Vertrektijd|Een vertrektijd zegt wanneer je reis begint. Een aankomsttijd zegt wanneer je er bent.|vertrek~🚆~departure;aankomst~🏁~arrival;uur~🕐~hour|De trein rijdt om 10:00 weg. Wat is 10:00?|vertrektijd|aankomsttijd|prijs
+Vertraging|Bij vertraging komt het vervoer later. Kijk op het informatiebord.|vertraging~⏳~delay;later~➡️~later;bord~ℹ️~board|De bus komt tien minuten later. Wat is er?|vertraging|korting|vakantie
+#11
+Het schoolgebouw|In een schoolgebouw volg je lessen. In een lokaal zit vaak een groep studenten.|school~🏫~school;lokaal~🚪~classroom;gang~🚶~corridor|Waar krijg je meestal les?|lokaal|keuken|trein
+Schoolspullen|Met een pen schrijf je. In een boek lees je. Je draagt spullen in een tas.|pen~🖊️~pen;boek~📖~book;tas~🎒~bag|Waarmee schrijf je op papier?|pen|tas|stoel
+Docent en student|De docent helpt je leren. Een student volgt de opleiding.|docent~🧑‍🏫~teacher;student~🧑‍🎓~student;klas~👥~class|Wie geeft de les?|docent|student|chauffeur
+Rooster|Op het rooster staan je lessen, tijden en lokalen.|rooster~📅~timetable;les~📚~lesson;lokaal~🚪~classroom|Waar zoek je hoe laat je les begint?|rooster|kassabon|menukaart
+Instructies|Lees betekent kijk naar de tekst. Schrijf betekent zet woorden op papier. Luister betekent let op geluid.|lees~📖~read;schrijf~✍️~write;luister~👂~listen|De docent zegt: schrijf je naam. Wat doe je?|Je zet je naam op papier.|Je sluit je boek.|Je loopt naar buiten.
+Vragen stellen|Als je iets niet begrijpt, vraag je om uitleg. Dat is een normale manier om te leren.|vraag~❓~question;uitleg~💬~explanation;begrijpen~💡~understand|Wat zeg je als je iets niet begrijpt?|Kun je het nog eens uitleggen?|Ik ben klaar.|Tot morgen.
+Computer op school|Met een toetsenbord typ je. Met een muis wijs je aan. Op een scherm lees je.|muis~🖱️~mouse;scherm~🖥️~screen;toetsenbord~⌨️~keyboard|Waarmee typ je een wachtwoord?|toetsenbord|scherm|stoel
+Samenwerken|Verdeel het werk en luister naar elkaar. Vraag hulp als je vastloopt.|team~👥~team;taak~📋~task;hulp~🤝~help|Wat past bij goed samenwerken?|We verdelen de taken.|Ik luister nooit.|Ik verstop het werk.
+Afmelden|Als je niet kunt komen, meld je dat volgens de afspraken van school. Vertel kort waarom.|ziek~🤒~ill;afmelden~📞~report absence;afspraak~📅~appointment|Welke boodschap past als je ziek bent?|Ik ben ziek en meld me af.|Ik heb de bus gekocht.|Mijn boek is groen.
+#12
+Werkplek|Een werkplek is de plek waar je werkt. Een collega werkt met je samen.|werkplek~🖥️~workplace;collega~👥~colleague;baas~🧑‍💼~manager|Wie werkt met jou samen?|collega|klant van een andere winkel|reiziger
+Stage|Tijdens stage leer je het beroep in de praktijk. Een begeleider helpt je.|stage~🧑‍🔧~internship;begeleider~🤝~supervisor;leren~📚~learn|Wie helpt je op je stage met leren?|begeleider|buschauffeur|buurman
+Werktijden|Kom op de afgesproken tijd. Begin- en eindtijd staan in een rooster.|begin~🟢~start;einde~🏁~end;rooster~📅~schedule|Je start om 09:00. Hoe laat moet je klaarstaan?|negen uur|elf uur|twaalf uur
+Werkinstructies|Lees de opdracht. Vraag om uitleg als iets onduidelijk is. Voer de afgesproken stappen uit.|opdracht~📋~task;stap~👣~step;maken~🛠️~make|Wat doe je als je de opdracht niet begrijpt?|Ik vraag om uitleg.|Ik raad maar wat.|Ik verlaat de werkplek.
+Gereedschap|Gebruik geschikt gereedschap en leg het na gebruik terug.|schroevendraaier~🪛~screwdriver;hamer~🔨~hammer;schaar~✂️~scissors|Waarmee draai je een schroef aan?|schroevendraaier|hamer|schaar
+Veilig werken|Let op waarschuwingen. Meld gevaar en volg de veiligheidsinstructies.|gevaar~⚠️~danger;veilig~✅~safe;stop~🛑~stop|Je ziet een gevaarlijke situatie. Wat doe je?|Ik meld het gevaar.|Ik negeer het.|Ik maak het erger.
+ICT op het werk|Een computer, kabel en scherm zijn veelgebruikte ICT-middelen.|computer~💻~computer;kabel~🔌~cable;scherm~🖥️~screen|Waarop zie je het beeld van de computer?|scherm|kabel|muis
+Een probleem melden|Vertel wat niet werkt en wat je al hebt geprobeerd. Geef geen wachtwoorden door.|probleem~⚠️~problem;melding~📩~report;helpen~🤝~help|Welke melding is duidelijk?|Mijn scherm blijft zwart.|Alles is raar.|Doe iets.
+Klant helpen|Groet de klant, luister en stel vragen. Spreek vriendelijk en duidelijk.|klant~🧑~customer;hallo~👋~hello;vraag~❓~question|Hoe begin je een gesprek met een klant?|Goedemorgen, hoe kan ik u helpen?|Ga weg.|Ik luister niet.
+Pauze|Tijdens een pauze rust je even uit. Houd je aan de afspraken op het werk.|pauze~☕~break;eten~🍽️~eat;rust~🛋️~rest|Wat is een pauze?|Een afgesproken onderbreking.|De hele werkdag.|Een opdracht.
+Dienst afronden|Vertel wat af is en wat nog moet gebeuren. Ruim je werkplek op.|klaar~✅~finished;opruimen~🧹~tidy up;overdracht~📋~handover|Wat zeg je bij een goede overdracht?|Dit is klaar, dit moet nog.|Zoek het maar uit.|Ik zeg niets.
+#13
+Ik en jij|Ik gebruik je voor jezelf. Jij gebruik je voor degene met wie je praat.|ik~🙋~I;jij~👉~you;wij~👥~we|Vul in: ___ heet Sam. (over jezelf)|Ik|Jij|Wij
+Hij, zij en wij|Hij en zij kunnen naar één persoon verwijzen. Wij betekent ik en een of meer anderen.|hij~👤~he;zij~👤~she;wij~👥~we|Sam en ik gaan samen. Welk woord past?|Wij|Hij|Ik
+Zijn|Het werkwoord zijn verandert: ik ben, jij bent, wij zijn.|ik ben~🙋~I am;jij bent~👉~you are;wij zijn~👥~we are|Vul in: Ik ___ student.|ben|bent|zijn
+Hebben|Het werkwoord hebben verandert: ik heb, jij hebt, wij hebben.|ik heb~🙋~I have;jij hebt~👉~you have;wij hebben~👥~we have|Vul in: Wij ___ een boek.|hebben|heb|hebt
+Werkwoorden|Een werkwoord vertelt wat iemand doet. Ik lees, jij leest, wij lezen.|lezen~📖~read;schrijven~✍️~write;lopen~🚶~walk|Vul in: Jij ___ een boek.|leest|lees|lezen
+De en het|Veel woorden hebben de of het. Leer het lidwoord samen met het woord.|de stoel~🪑~the chair;het huis~🏠~the house;de fiets~🚲~the bicycle|Welk lidwoord hoort bij huis?|het|de|een de
+Een|Een gebruik je bij één niet nader bepaald ding: een boek of een tas.|een boek~📖~a book;een tas~🎒~a bag;een pen~🖊️~a pen|Vul in: Ik koop ___ pen.|een|het een|de een
+Meervoud|Bij meer dan één ding verandert het woord vaak. Boek wordt boeken, stoel wordt stoelen.|boek~📖~book;boeken~📚~books;stoelen~🪑🪑~chairs|Wat is het meervoud van boek?|boeken|boeks|boekje
+Ontkennen|Niet ontkent vaak een werkwoord of eigenschap. Geen gebruik je bij bijvoorbeeld geen fiets.|niet~❌~not;geen~🚫~no;nee~👎~no|Vul in: Ik heb ___ fiets.|geen|niet een|nee een
+Woordvolgorde|In een gewone zin staat de persoonsvorm meestal op de tweede plaats: Ik lees een boek.|ik lees~📖~I read;jij werkt~🛠️~you work;wij lopen~🚶~we walk|Welke zin heeft de juiste volgorde?|Ik lees een boek.|Ik een boek lees.|Lees ik een boek.
+Vragen maken|Bij een ja-nee-vraag staat het werkwoord meestal vooraan: Heb jij een pen?|heb jij~❓~do you have;ben jij~❓~are you;werk jij~❓~do you work|Welke zin is een ja-nee-vraag?|Heb jij een pen?|Jij hebt een pen.|Een pen jij hebt.
+#14
+Begroeten|Begin een gesprek met een groet. Kies een groet die bij het moment past.|hallo~👋~hello;goedemorgen~🌅~good morning;doei~👋~bye|Het is 08:00. Welke groet past?|Goedemorgen.|Goedenavond.|Welterusten.
+Kennismaken|Vertel je naam en vraag de naam van de ander.|hoe heet je~❓~what is your name;ik heet~🙋~my name is;aangenaam~🤝~nice to meet you|Iemand vraagt: Hoe heet je? Wat antwoord je?|Ik heet Sam.|Ik ben tien uur.|Ik heb een fiets.
+Hoe gaat het?|Je kunt kort antwoorden hoe het met je gaat. Vraag ook naar de ander.|goed~👍~well;prima~😊~fine;niet zo goed~😕~not so well|Iemand vraagt hoe het gaat. Welke reactie past?|Goed, dank je.|Ik heet maandag.|Tot ziens gisteren.
+Om hulp vragen|Leg kort uit wat je nodig hebt. Vraag vriendelijk of iemand kan helpen.|hulp~🤝~help;alsjeblieft~🙏~please;bedankt~🙏~thanks|Welke zin is een verzoek om hulp?|Kun je mij helpen?|Ik heb geen vraag.|Ik ga naar huis.
+Niet verstaan|Zeg dat je het niet verstaat en vraag of iemand langzamer kan praten.|langzaam~🐢~slowly;herhalen~🔁~repeat;luisteren~👂~listen|Iemand praat te snel. Wat vraag je?|Kun je langzamer praten?|Kun je sneller lopen?|Waar is mijn tas?
+Aan de telefoon|Noem je naam. Vertel waarom je belt. Sluit het gesprek beleefd af.|telefoon~📞~telephone;hallo~👋~hello;tot ziens~👋~goodbye|Wat zeg je aan het begin van een telefoongesprek?|Hallo, met Sam.|Dag, ik hang op.|Ik hoor niets en zeg niets.
+Een afspraak maken|Spreek een dag en tijd af. Herhaal de afspraak zodat die duidelijk is.|afspraak~📅~appointment;morgen~➡️~tomorrow;uur~🕐~hour|Welke reactie bevestigt een afspraak?|Morgen om tien uur is goed.|Ik weet niets.|Ik ben een boek.
+In de winkel|Vraag beleefd naar een product of de prijs. Bedank de medewerker.|prijs~🏷️~price;kaas~🧀~cheese;bedankt~🙏~thanks|Welke vraag stel je om de prijs te weten?|Hoeveel kost dit?|Hoe heet je?|Waar woon je?
+Op school|Vraag je docent om extra uitleg als je iets niet snapt.|docent~🧑‍🏫~teacher;vraag~❓~question;uitleg~💬~explanation|Welke zin past bij extra uitleg vragen?|Kun je dat nog een keer uitleggen?|Ik koop een kaartje.|Ik ga slapen.
+Op stage|Vertel wat je hebt gedaan en vraag wat je hierna moet doen.|taak~📋~task;klaar~✅~finished;collega~👥~colleague|Je bent klaar met je taak. Wat vraag je?|Wat kan ik nu doen?|Hoeveel kost een appel?|Waar is mijn bed?
+Beleefd afsluiten|Bedank de ander en neem afscheid. Tot morgen gebruik je als je iemand morgen weer ziet.|dank je~🙏~thank you;tot morgen~📅~see you tomorrow;doei~👋~bye|Je ziet de ander morgen weer. Wat zeg je?|Tot morgen.|Goedemorgen gisteren.|Ik heet morgen.
+#15
+Woorden lezen|Lees van links naar rechts. Kijk naar alle letters van het woord.|bal~⚽~ball;boek~📖~book;huis~🏠~house|Welk woord hoort bij een gebouw waarin je woont?|huis|bal|boek
+Letters combineren|Voeg letters samen tot een woord. B-o-e-k wordt boek.|boek~📖~book;pen~🖊️~pen;tas~🎒~bag|Welk woord ontstaat uit p-e-n?|pen|pan|nap
+Korte zinnen lezen|Lees de zin helemaal. Zoek wie iets doet en wat die persoon doet.|Ik lees.~📖~I read.;Ik loop.~🚶~I walk.;Ik slaap.~🛏️~I sleep.|Sam leest een boek. Wat doet Sam?|lezen|lopen|slapen
+Hoofdletters|Begin een zin met een hoofdletter. Namen krijgen ook een hoofdletter.|Sam~👤~Sam;Nederland~🇳🇱~Netherlands;Hallo.~👋~Hello.|Welke zin begint met een hoofdletter?|Ik lees.|ik lees.|ik Lees.
+Punt en vraagteken|Een gewone mededeling eindigt vaak met een punt. Een vraag eindigt met een vraagteken.|punt~. ~full stop;vraagteken~❓~question mark;Hoe heet je?~💬~What is your name?|Welk teken hoort achter Hoe gaat het___?|?|.|,
+Naam en adres|Op een formulier vul je je eigen gegevens in. Deel die alleen als dat nodig en veilig is.|naam~👤~name;adres~🏠~address;postcode~✉️~postal code|Bij welk veld schrijf je hoe je heet?|naam|postcode|telefoonnummer
+Een bericht lezen|Lees eerst wie het bericht stuurt en welke informatie belangrijk is.|bericht~💬~message;morgen~➡️~tomorrow;school~🏫~school|Bericht: Morgen begint de les om 09:00. Hoe laat begint de les?|negen uur|acht uur|tien uur
+Een kort bericht schrijven|Begin met een groet. Schrijf kort wat je wilt zeggen en sluit vriendelijk af.|hallo~👋~hello;bedankt~🙏~thanks;groet~✉️~greeting|Welk bericht is duidelijk voor je docent?|Hallo, ik ben ziek en kom vandaag niet.|Hallo, iets met misschien.|Nee, groen, stoel.
+Een formulier lezen|Bekijk het label van elk veld. Naam is iets anders dan geboortedatum.|formulier~📋~form;datum~📅~date;handtekening~✍️~signature|Waar vul je je geboortedag, maand en jaar in?|geboortedatum|naam|straat
+Een instructie lezen|Volg de stappen in de juiste volgorde. Eerst betekent voordat iets anders gebeurt. Laatst betekent kort geleden.|eerst~1️⃣~first;daarna~2️⃣~then;laatst~🕰️~recently|Lees: Eerst opslaan, daarna sluiten. Wat doe je eerst?|opslaan|sluiten|uitzetten
+Een korte e-mail|Een e-mail heeft vaak een onderwerp, een begroeting, een bericht en een afsluiting.|onderwerp~🏷️~subject;bericht~✉️~message;groet~👋~greeting|Wat is een duidelijk onderwerp voor een ziekmelding?|Ziekmelding|Hallo allemaal iets|Groen
