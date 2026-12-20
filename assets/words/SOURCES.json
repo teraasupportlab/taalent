@@ -744,7 +744,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "male voice pronunciation for \"dankjewel\" .",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nl-dankjewel.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Nl-dankjewel.ogg",
+    "local": "assets/words/dankjewel-32ce02.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "datum": {
     "source": "https://commons.wikimedia.org/wiki/File:Nl-datum.ogg",
@@ -838,7 +840,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nl-Denemarken.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nl-Denemarken.ogg",
+    "local": "assets/words/denemarken-6be42c.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "dertien": {
     "source": "https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar",
@@ -915,7 +919,8 @@
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
     "url": "https://upload.wikimedia.org/wikipedia/commons/3/32/Nl-docent.ogg",
-    "status": "source metadata verified; exact spoken text not independently listened to"
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned",
+    "local": "assets/words/docent-4c48f7.mp3"
   },
   "doei": {
     "source": "https://commons.wikimedia.org/wiki/File:Nl-doei.ogg",
@@ -933,7 +938,8 @@
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Nl-dokter.ogg",
-    "status": "source metadata verified; exact spoken text not independently listened to"
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned",
+    "local": "assets/words/dokter-61c944.mp3"
   },
   "donderdag": {
     "source": "https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar",
@@ -964,7 +970,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nl-donkergroen.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Nl-donkergroen.ogg",
+    "local": "assets/words/donkergroen-d54da9.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "douche": {
     "source": "https://commons.wikimedia.org/wiki/File:Nl-douche.ogg",
@@ -973,7 +981,8 @@
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "male voice pronunciation for \"douche\" .",
     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Nl-douche.ogg",
-    "status": "source metadata verified; exact spoken text not independently listened to"
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned",
+    "local": "assets/words/douche-2b3240.mp3"
   },
   "drie": {
     "source": "https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-drie.wav",
@@ -1155,7 +1164,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nl-euro.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Nl-euro.ogg",
+    "local": "assets/words/euro-b54124.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "familie": {
     "source": "https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-familie.wav",
@@ -1216,7 +1227,8 @@
     "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/",
     "description": "Dutch pronunciation of \"formulier\"",
     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nl-formulier.ogg",
-    "status": "source metadata verified; exact spoken text not independently listened to"
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned",
+    "local": "assets/words/formulier-ad1902.mp3"
   },
   "gang": {
     "source": "https://commons.wikimedia.org/wiki/File:Nl-gang.ogg",
@@ -1286,7 +1298,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nl-geen_probleem.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Nl-geen_probleem.ogg",
+    "local": "assets/words/geen-probleem-ddfad4.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "gevaar": {
     "source": "https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-gevaar.wav",
@@ -1377,7 +1391,9 @@
     "license": "CC BY-SA 3.0",
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nl-goedemiddag.ogg"
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Nl-goedemiddag.ogg",
+    "local": "assets/words/goedemiddag-624859.mp3",
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned"
   },
   "goedemorgen": {
     "source": "https://commons.wikimedia.org/wiki/File:Nl-goedemorgen.ogg",
@@ -1526,7 +1542,8 @@
     "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
     "description": "Dutch pronunciation",
     "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Nl-gram.ogg",
-    "status": "source metadata verified; exact spoken text not independently listened to"
+    "status": "source metadata verified; audio retrieved and converted; spoken text not independently auditioned",
+    "local": "assets/words/gram-caa751.mp3"
   },
   "grijs": {
     "source": "https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-grijs.wav",
@@ -1773,12 +1790,15 @@
     }
   },
   "hoe heet u": {
-    "source": "https://commons.wikimedia.org/wiki/File:Nl-hoe_heet_u.ogg",
-    "artist": "Jcwf",
-    "license": "CC BY-SA 4.0",
-    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-    "description": "pronunciation file fr.wikibooks Guide de conversation\nhoe heet u?",
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nl-hoe_heet_u.ogg"
+    "source": "https://tatoeba.org/en/sentences/show/330701",
+    "artist": "arh",
+    "license": "CC BY-NC-ND 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+    "url": "https://tatoeba.org/en/audio/download/1050500",
+    "description": "Exact Dutch transcript in Tatoeba export; audio 1050500. Original MP3 unchanged. ",
+    "local": "assets/words/hoe-heet-u-tatoeba-original.mp3",
+    "status": "exact transcript and per-audio license verified; original MP3 unmodified; not independently auditioned",
+    "alternateSource": "https://commons.wikimedia.org/wiki/File:Nl-hoe_heet_u.ogg"
   },
   "honderd": {
     "source": "https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-honderd.wav",

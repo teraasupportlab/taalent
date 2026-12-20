@@ -2,9 +2,9 @@
   "generated": "2026-12-20",
   "note": "Missing entries do not imply a recording exists. Verify exact text, voice, file, license and decode before adding. Local human audio only; no TTS.",
   "counts": {
-    "local": 313,
+    "local": 325,
     "source_not_verified": 16,
-    "source_verified_missing_file": 69
+    "source_verified_missing_file": 57
   },
   "moduleCoverage": [
     {
@@ -18,99 +18,99 @@
       "module": 2,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 35,
-      "totalSamples": 54
+      "localSamples": 59,
+      "totalSamples": 75
     },
     {
       "module": 3,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 56,
-      "totalSamples": 62
+      "localSamples": 74,
+      "totalSamples": 78
     },
     {
       "module": 4,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 27,
-      "totalSamples": 29
+      "localSamples": 41,
+      "totalSamples": 45
     },
     {
       "module": 5,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 23,
-      "totalSamples": 24
+      "localSamples": 40,
+      "totalSamples": 40
     },
     {
       "module": 6,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 20,
-      "totalSamples": 24
+      "localSamples": 33,
+      "totalSamples": 40
     },
     {
       "module": 7,
       "lessons": 10,
       "localLessons": 10,
-      "localSamples": 28,
-      "totalSamples": 30
+      "localSamples": 47,
+      "totalSamples": 50
     },
     {
       "module": 8,
       "lessons": 8,
       "localLessons": 8,
-      "localSamples": 20,
-      "totalSamples": 24
+      "localSamples": 36,
+      "totalSamples": 40
     },
     {
       "module": 9,
       "lessons": 10,
       "localLessons": 10,
-      "localSamples": 21,
-      "totalSamples": 30
+      "localSamples": 37,
+      "totalSamples": 50
     },
     {
       "module": 10,
       "lessons": 10,
       "localLessons": 9,
-      "localSamples": 21,
-      "totalSamples": 30
+      "localSamples": 33,
+      "totalSamples": 50
     },
     {
       "module": 11,
       "lessons": 10,
       "localLessons": 9,
-      "localSamples": 23,
-      "totalSamples": 30
+      "localSamples": 40,
+      "totalSamples": 50
     },
     {
       "module": 12,
       "lessons": 12,
       "localLessons": 12,
-      "localSamples": 26,
-      "totalSamples": 36
+      "localSamples": 42,
+      "totalSamples": 60
     },
     {
       "module": 13,
       "lessons": 12,
       "localLessons": 10,
-      "localSamples": 22,
-      "totalSamples": 36
+      "localSamples": 39,
+      "totalSamples": 60
     },
     {
       "module": 14,
       "lessons": 12,
       "localLessons": 12,
-      "localSamples": 31,
-      "totalSamples": 36
+      "localSamples": 54,
+      "totalSamples": 60
     },
     {
       "module": 15,
       "lessons": 12,
       "localLessons": 12,
-      "localSamples": 29,
-      "totalSamples": 36
+      "localSamples": 52,
+      "totalSamples": 60
     }
   ],
   "targets": [
@@ -1466,7 +1466,8 @@
         "2.6"
       ],
       "questions": [],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/dankjewel-32ce02.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-dankjewel.ogg",
       "artist": "Annabel",
       "license": "CC BY-SA 3.0",
@@ -1560,7 +1561,8 @@
         "2.5"
       ],
       "questions": [],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/denemarken-6be42c.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-Denemarken.ogg",
       "artist": "Marcel Coenders",
       "license": "CC BY-SA 3.0",
@@ -1639,8 +1641,9 @@
         "11.3",
         "14.9"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
       "search": "https://commons.wikimedia.org/w/index.php?search=Dutch%20pronunciation%20docent&title=Special:MediaSearch&type=audio",
+      "local": "assets/words/docent-4c48f7.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-docent.ogg",
       "artist": "Marcel Coenders",
       "license": "CC BY-SA 3.0",
@@ -1678,8 +1681,9 @@
       "questions": [
         "5.7"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
       "search": "https://commons.wikimedia.org/w/index.php?search=Dutch%20pronunciation%20dokter&title=Special:MediaSearch&type=audio",
+      "local": "assets/words/dokter-61c944.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-dokter.ogg",
       "artist": "Marcel coenders",
       "license": "CC BY-SA 3.0",
@@ -1712,7 +1716,8 @@
       "questions": [
         "3.6"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/donkergroen-d54da9.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-donkergroen.ogg",
       "artist": "Marcel Coenders",
       "license": "CC BY-SA 3.0",
@@ -1728,8 +1733,9 @@
       "questions": [
         "8.5"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
       "search": "https://commons.wikimedia.org/w/index.php?search=Dutch%20pronunciation%20douche&title=Special:MediaSearch&type=audio",
+      "local": "assets/words/douche-2b3240.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-douche.ogg",
       "artist": "Marcel coenders",
       "license": "CC BY-SA 3.0",
@@ -1907,7 +1913,8 @@
       "questions": [
         "9.3"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/euro-b54124.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-euro.ogg",
       "artist": "Marcel Coenders",
       "license": "CC BY-SA 3.0",
@@ -1975,8 +1982,9 @@
       "questions": [
         "15.9"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
       "search": "https://commons.wikimedia.org/w/index.php?search=Dutch%20pronunciation%20formulier&title=Special:MediaSearch&type=audio",
+      "local": "assets/words/formulier-ad1902.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-formulier.ogg",
       "artist": "GerardM",
       "license": "CC BY-SA 3.0",
@@ -2039,7 +2047,8 @@
       "questions": [
         "2.6"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/geen-probleem-ddfad4.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-geen_probleem.ogg",
       "artist": "Marcel coenders",
       "license": "CC BY-SA 3.0",
@@ -2141,7 +2150,8 @@
         "2.1"
       ],
       "questions": [],
-      "status": "source_verified_missing_file",
+      "status": "local",
+      "local": "assets/words/goedemiddag-624859.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-goedemiddag.ogg",
       "artist": "Marcel coenders",
       "license": "CC BY-SA 3.0",
@@ -2263,8 +2273,9 @@
       "questions": [
         "9.4"
       ],
-      "status": "source_verified_missing_file",
+      "status": "local",
       "search": "https://commons.wikimedia.org/w/index.php?search=Dutch%20pronunciation%20gram&title=Special:MediaSearch&type=audio",
+      "local": "assets/words/gram-caa751.mp3",
       "source": "https://commons.wikimedia.org/wiki/File:Nl-gram.ogg",
       "artist": "Marcel coenders",
       "license": "CC BY-SA 3.0",
@@ -2549,12 +2560,13 @@
       "questions": [
         "2.4"
       ],
-      "status": "source_verified_missing_file",
-      "source": "https://commons.wikimedia.org/wiki/File:Nl-hoe_heet_u.ogg",
-      "artist": "Jcwf",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Nl-hoe_heet_u.ogg"
+      "status": "local",
+      "local": "assets/words/hoe-heet-u-tatoeba-original.mp3",
+      "source": "https://tatoeba.org/en/sentences/show/330701",
+      "artist": "arh",
+      "license": "CC BY-NC-ND 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-nc-nd/3.0/",
+      "url": "https://tatoeba.org/en/audio/download/1050500"
     },
     {
       "key": "honderd",

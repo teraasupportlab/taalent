@@ -1,5 +1,5 @@
 Nederlandse uitspraak – menselijke opnames
-Lokale opnames geconverteerd naar mono-MP3; bronlicenties blijven van toepassing. Niet-lokale verwijzingen uitsluitend documentatie.
+Lokale opnames meestal geconverteerd naar mono-MP3; Tatoeba-bestanden met ND-licentie zijn ongewijzigd overgenomen. Bronlicenties blijven van toepassing. Niet-lokale verwijzingen uitsluitend documentatie.
 
 aangenaam: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-aangenaam.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
 aankomst: GerardM; Gam3 (audio restoration) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-aankomst.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
@@ -74,24 +74,24 @@ dag: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-dag.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 dak: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dak.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
 dank je: Marcel coenders | CC0 | https://commons.wikimedia.org/wiki/File:Nl-dank_je.ogg | http://creativecommons.org/publicdomain/zero/1.0/deed.en |  | archief:  | lokale MP3
-dankjewel: Annabel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dankjewel.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+dankjewel: Annabel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dankjewel.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 datum: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-datum.ogg | https://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 de fiets: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
 de stoel: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
 december: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-december.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 deken: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-deken.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
-denemarken: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Denemarken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+denemarken: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Denemarken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 dertien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
 dertig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
 deur: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-deur.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
 dinsdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
-docent: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-docent.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+docent: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-docent.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 doei: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-doei.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
-dokter: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dokter.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+dokter: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dokter.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 donderdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
-donkergroen: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-donkergroen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
-douche: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-douche.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+donkergroen: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-donkergroen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+douche: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-douche.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 drie: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-drie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 driehoek: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-driehoek.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
@@ -105,18 +105,18 @@ Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wik
 elf: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
 eten: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-eten.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
-euro: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-euro.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+euro: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-euro.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 familie: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-familie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 februari: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-februari.ogg | https://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 fiets: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-fiets.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
-formulier: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-formulier.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+formulier: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-formulier.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
 gang: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gang.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 geel: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-geel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 geen: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-geen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
-geen probleem: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-geen_probleem.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+geen probleem: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-geen_probleem.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 gevaar: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-gevaar.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 gezin: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gezin.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
@@ -124,7 +124,7 @@ gisteren: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-gisteren.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 glas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-glas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
 goed: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goed.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
-goedemiddag: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goedemiddag.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+goedemiddag: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goedemiddag.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 goedemorgen: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goedemorgen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 goedenacht: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
 goedenavond: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
@@ -133,7 +133,7 @@ goedkoop: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-goedkoop.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 graag: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-graag.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
 graag gedaan: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
-gram: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gram.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+gram: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gram.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
 grijs: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-grijs.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 groen: Speaker: Robin van der Vliet
@@ -153,7 +153,7 @@ hij: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-hij.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 hoe gaat het met je: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
 hoe heet je: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
-hoe heet u: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-hoe_heet_u.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+hoe heet u: arh | CC BY-NC-ND 3.0 | https://tatoeba.org/en/sentences/show/330701 | https://creativecommons.org/licenses/by-nc-nd/3.0/ |  | archief:  | lokale MP3
 honderd: Speaker: Robin van der Vliet
 Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-honderd.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
 hoofd: Speaker: Robin van der Vliet
