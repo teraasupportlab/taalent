@@ -1,0 +1,75 @@
+/* sAAm Killroy: een decoratieve, transparante laag boven de modulekaarten. */
+.menu { position: relative; }
+.saam-killroy {
+  position: absolute;
+  width: var(--killroy-width, 112px);
+  aspect-ratio: 120 / 77;
+  overflow: hidden;
+  z-index: 3;
+  pointer-events: none;
+  user-select: none;
+  isolation: isolate;
+}
+.saam-killroy .kr-head {
+  position: absolute; width: 68%; aspect-ratio: 1025 / 880;
+  bottom: 8%; left: 16%; overflow: hidden;
+  transform: translateY(120%);
+  animation: kr-head 6.4s ease-in-out 1 both;
+}
+.saam-killroy .kr-sprite {
+  position: absolute; max-width: none; display: block; pointer-events: none;
+}
+.saam-killroy .kr-head > .kr-sprite {
+  width: 122.3415%; left: -10.7317%; top: -3.4091%;
+}
+.saam-killroy .kr-hand {
+  position: absolute; width: 22%; aspect-ratio: 370 / 310;
+  bottom: 0; overflow: hidden;
+  transform: translateY(120%);
+  animation: kr-hand 6.4s ease-in-out 1 both;
+}
+.saam-killroy .kr-left { left: 0; }
+.saam-killroy .kr-right { right: 0; }
+.saam-killroy .kr-left > .kr-sprite { width: 338.9189%; left: -29.7297%; top: -300%; }
+.saam-killroy .kr-right > .kr-sprite { width: 338.9189%; left: -208.1081%; top: -300%; }
+.saam-killroy .kr-eyes {
+  position: absolute; left: 30%; top: 46%; width: 40%; height: 15%;
+  display: flex; justify-content: space-between;
+  filter: drop-shadow(0 0 2px #55ff46);
+  animation: kr-gaze 6.4s ease-in-out 1 both;
+}
+.saam-killroy .kr-eye {
+  width: 36%; height: 94%; background: #adff99;
+  border-radius: 50%;
+  box-shadow: 0 0 3px #8fff74;
+  transform-origin: center;
+  animation: kr-blink 6.4s linear 1 both;
+}
+.saam-killroy .kr-mouth {
+  position: absolute; left: 43%; top: 65%; width: 15%; height: 7%;
+  border-radius: 15% 15% 80% 80% / 15% 15% 100% 100%;
+  background: #adff99; box-shadow: 0 0 3px #66ff52;
+}
+@keyframes kr-hand {
+  0%, 5% { transform: translateY(120%); }
+  17%, 88% { transform: translateY(0); }
+  99%, 100% { transform: translateY(120%); }
+}
+@keyframes kr-head {
+  0%, 18% { transform: translateY(120%); }
+  34%, 76% { transform: translateY(0); }
+  90%, 100% { transform: translateY(120%); }
+}
+@keyframes kr-gaze {
+  0%, 36% { transform: translateX(0); }
+  43%, 51% { transform: translateX(-24%); }
+  61%, 68% { transform: translateX(24%); }
+  76%, 100% { transform: translateX(0); }
+}
+@keyframes kr-blink {
+  0%, 55%, 58%, 100% { transform: scaleY(1); }
+  56.5% { transform: scaleY(.1); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .saam-killroy { display: none; }
+}
