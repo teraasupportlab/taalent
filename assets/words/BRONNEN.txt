@@ -1,58 +1,505 @@
-Nederlandse uitspraak – Wikimedia Commons
-Afzonderlijke bronnen en licenties. Lokale bestanden omgezet van Ogg naar mono-MP3; dezelfde licentie blijft van toepassing. Online-opnames worden ongewijzigd afgespeeld.
+Nederlandse uitspraak – menselijke opnames
+Lokale opnames geconverteerd naar mono-MP3; bronlicenties blijven van toepassing. Niet-lokale verwijzingen uitsluitend documentatie.
 
-acht: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-acht.ogg | https://creativecommons.org/licenses/by-sa/3.0 | lokale MP3
-bal: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bal.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-been: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-been.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-boek: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boek.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-bomen: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bomen.ogg | https://creativecommons.org/licenses/by-sa/3.0 | lokale MP3
-boom: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boom.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-boot: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boot.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-bot: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bot.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-brief: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-brief.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-buren: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-buren.ogg | https://creativecommons.org/licenses/by-sa/3.0 | lokale MP3
-bus: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bus.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-dak: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dak.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-dank je: Marcel coenders | CC0 | https://commons.wikimedia.org/wiki/File:Nl-dank_je.ogg | http://creativecommons.org/publicdomain/zero/1.0/deed.en | online Ogg
-deur: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-deur.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-doei: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-doei.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-fiets: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-fiets.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | lokale MP3
-glas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-glas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-goed: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goed.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-hallo: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-hallo.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-huis: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-huis.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-hut: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-hut.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-huur: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-huur.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-ijs: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ijs.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-ja: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ja.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-kaas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kaas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-kat: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kat.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-lamp: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-lamp.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-licht: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-licht.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-maan: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-maan.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-maken: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-maken.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-man: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-man.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-map: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-map.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-meet: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-meet.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-met: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-met.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-muis: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-muis.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-muur: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-muur.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-nee: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-nee.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-neus: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-neus.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-pen: Hooiwind | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-pen.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-pot: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-pot.ogg | https://creativecommons.org/licenses/by/2.5 | online Ogg
-raam: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-raam.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-sap:  | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-sap.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-schaar: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-schaar.ogg | https://creativecommons.org/licenses/by/2.5 | online Ogg
-schip: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-schip.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-schoen: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-schoen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-school: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-school.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-stoel: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-stoel.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-tas: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-tas.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-trein: Ejhoekstra | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-trein.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-vies: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vies.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-vis: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vis.ogg | https://creativecommons.org/licenses/by-sa/3.0 | online Ogg
-vuur: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-vuur.ogg | https://creativecommons.org/licenses/by/2.5 | online Ogg
-weg: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-weg.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-zeep: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-zeep.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
-zon: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-zon.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | online Ogg
+aangenaam: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-aangenaam.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+aankomst: GerardM; Gam3 (audio restoration) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-aankomst.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+aardappel: GerardM; Gam3 (audio restoration) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-aardappel.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+acht: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-acht.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+achttien: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-achttien.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+adres: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-adres.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+afmelden: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-afmelden.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+afspraak: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-afspraak.ogg | https://creativecommons.org/licenses/by/2.5/ |  | archief:  | lokale MP3
+allergie: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-allergie.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+alsjeblieft: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-alsjeblieft.ogg | https://creativecommons.org/licenses/by/2.5 |  | archief:  | lokale MP3
+alstublieft: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-alstublieft.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+appel: GerardM; Alphathon and Gam3 (audio restoration) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-appel.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+april: GerardM; Marcel coenders (current revision upload) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-april.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+arm: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-arm.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+augustus: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-augustus.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+auto: GerardM (original); Marcel Coenders (2015 version); Gam3 (audio restoration) | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-auto.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+baas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-baas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+bal: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bal.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+banaan: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-banaan.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+bank: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-bank.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+bed: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-bed.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+bedankt: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bedankt.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+been: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-been.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+begeleider: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-begeleider.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+begin: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-begin.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+begrijpen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-begrijpen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+bericht: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bericht.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+betalen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-betalen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+binnen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-binnen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+blauw: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-blauw.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+boek: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boek.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+boeken: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boeken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+bomen: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bomen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+bon: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bon.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+boom: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boom.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+boot: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boot.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+bord: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-bord.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+borstel: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-borstel.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+bot: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bot.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+boterham: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-boterham.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+brief: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-brief.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+broek: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-broek.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+broer: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-broer.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+brood: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-brood.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+bruin: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-bruin.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+buiten: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-buiten.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+buren: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-buren.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+bus: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-bus.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+chauffeur: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-chauffeur.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+cijfer: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-cijfer.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+cirkel: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-cirkel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+collega: Jcwf | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-collega.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+computer: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-computer.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+daarna: Jcwf | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-daarna.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+dag: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-dag.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+dak: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dak.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+dank je: Marcel coenders | CC0 | https://commons.wikimedia.org/wiki/File:Nl-dank_je.ogg | http://creativecommons.org/publicdomain/zero/1.0/deed.en |  | archief:  | lokale MP3
+dankjewel: Annabel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dankjewel.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+datum: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-datum.ogg | https://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+de fiets: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+de stoel: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+december: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-december.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+deken: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-deken.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+denemarken: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Denemarken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+dertien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+dertig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+deur: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-deur.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+dinsdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+docent: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-docent.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+doei: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-doei.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+dokter: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-dokter.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+donderdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+donkergroen: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-donkergroen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+douche: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-douche.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+drie: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-drie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+driehoek: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-driehoek.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+een boek: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+eenentwintig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+eerst: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-eerst.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+ei: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-ei.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+einde: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-einde.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+elf: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+eten: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-eten.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+euro: Marcel Coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-euro.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+familie: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-familie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+februari: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-februari.ogg | https://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+fiets: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-fiets.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+formulier: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-formulier.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+gang: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gang.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+geel: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-geel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+geen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-geen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+geen probleem: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-geen_probleem.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+gevaar: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-gevaar.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+gezin: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gezin.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+gisteren: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-gisteren.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+glas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-glas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+goed: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goed.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+goedemiddag: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goedemiddag.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+goedemorgen: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-goedemorgen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+goedenacht: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+goedenavond: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+goedendag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+goedkoop: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-goedkoop.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+graag: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-graag.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+graag gedaan: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+gram: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-gram.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+grijs: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-grijs.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+groen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-groen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+groet: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-groet.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+hallo: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-hallo.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+halte: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-halte.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+hamer: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-hamer.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+hand: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-hand.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+handtekening: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-handtekening.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+helpen: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+herhalen: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+het huis: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+hij: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-hij.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+hoe gaat het met je: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+hoe heet je: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+hoe heet u: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-hoe_heet_u.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+honderd: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-honderd.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+hoofd: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-hoofd.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+huis: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-huis.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+hulp: Floor Arts, Deniz Başkent & Terrin N. Tamati; VariaNTS corpus speaker p01 | CC BY 4.0 | https://doi.org/10.5281/zenodo.3932039 | https://creativecommons.org/licenses/by/4.0/ |  | archief: https://zenodo.org/records/3932039/files/VariaNTS%20corpus.zip?download=1 | lokale MP3
+hut: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-hut.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+huur: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-huur.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+ijs: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ijs.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+ik: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-ik.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+ik heet: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-ik_heet.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+ik leer: rose_d | CC BY-NC 4.0 | https://tatoeba.org/en/sentences/show/7451602 | https://creativecommons.org/licenses/by-nc/4.0/ |  | archief:  | lokale MP3
+ik lees: rose_d | CC BY-NC 4.0 | https://tatoeba.org/en/sentences/show/760078 | https://creativecommons.org/licenses/by-nc/4.0/ |  | archief:  | lokale MP3
+ik slaap: rose_d | CC BY-NC 4.0 | https://tatoeba.org/en/sentences/show/8101377 | https://creativecommons.org/licenses/by-nc/4.0/ |  | archief:  | lokale MP3
+inchecken: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-inchecken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+ja: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ja.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+januari: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-januari.ogg | https://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+jij: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-jij.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+jij bent: rose_d | CC BY-NC 4.0 | https://tatoeba.org/en/sentences/show/412340 | https://creativecommons.org/licenses/by-nc/4.0/ |  | archief:  | lokale MP3
+juli: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-juli.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+juni: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-juni.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+kaartje: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kaartje.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+kaas: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kaas.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+kabel: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kabel.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+kassa: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kassa.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+kat: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kat.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+kennis: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-kennis.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+keuken: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-keuken.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+kilo: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kilo.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+klaar: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-klaar.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+klant: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-klant.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+klas: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-klas.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+kleinkind: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kleinkind.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+knie: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-knie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+koelkast: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-koelkast.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+koffie: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-koffie.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+komkommer: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-komkommer.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+koorts: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-koorts.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+kop: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-kop.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+kussen: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-kussen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+laatst: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-laatst.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+lamp: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-lamp.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+langzaam: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-langzaam.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+later: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-later.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+lees: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-lees.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+lepel: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-lepel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+leren: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-leren.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+les: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-les.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+lezen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-lezen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+licht: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-licht.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+lichtblauw: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-lichtblauw.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+lijst: GerardM | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-lijst.ogg | https://creativecommons.org/licenses/by/2.5 |  | archief:  | bron bekend; niet lokaal
+links: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-links.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+lokaal: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-lokaal.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+lopen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-lopen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+luister: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-luister.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+luisteren: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-luisteren.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+lunch: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-lunch.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+maan: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-maan.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+maandag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+maart: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-maart.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+maat: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-maat.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+maken: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-maken.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+man: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-man.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+mandje: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-mandje.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+map: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-map.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+marokko: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Marokko.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+meet: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-meet.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+mei: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-mei.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+melding: Annabel | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-melding.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+melk: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-melk.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+met: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-met.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | lokale MP3
+mijn naam is: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-mijn_naam_is.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+minuut: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-minuut.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+moeder: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-moeder.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+mond: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-mond.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+morgen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-morgen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+muis: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-muis.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+munt: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-munt.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+muur: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-muur.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+naam: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-naam.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | lokale MP3
+nederland: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-Nederland.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+nee: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-nee.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+negen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-negen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+negenennegentig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+negentien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+negentig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+neus: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-neus.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+niet: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-niet.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+niet zo goed: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-niet_zo_goed.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+november: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-november.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+nul: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-nul.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+nummer: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-nummer.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+oekraïne: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Oekra%C3%AFne.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+oktober: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-oktober.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+oma: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-oma.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+onderwerp: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-onderwerp.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+oog: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-oog.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+oom: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-oom.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+oor: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-oor.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+opa: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-opa.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+opdracht: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-opdracht.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+opruimen: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-opruimen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+oranje: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-oranje.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+ouders: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ouders.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+ovaal: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ovaal.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+overdracht: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-overdracht.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+paars: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-paars.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+pan: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-pan.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+pardon: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-pardon.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+pas: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-pas.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+pauze: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-pauze.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+peer: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-peer.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+pen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-pen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+perron: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-perron.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+pijn: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-pijn.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+pinnen: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-pinnen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+polen: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Polen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+postcode: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-postcode.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+pot: Gerard Meijssen | CC BY 2.5 | https://commons.wikimedia.org/wiki/File:Nl-pot.ogg | https://creativecommons.org/licenses/by/2.5 | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+praten: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-praten.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+prijs: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-prijs.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+prima: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-prima.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+probleem: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-probleem.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+punt: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-punt.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+raam: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-raam.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+rechtdoor: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-rechtdoor.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+rechthoek: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-rechthoek.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+rechts: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-rechts.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+rijst: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-rijst.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+rood: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-rood.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+rooster: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-rooster.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+roze: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-roze.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+ruilen: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-ruilen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+rust: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-rust.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+sam: marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Sam.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+sap: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-sap.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+schaar: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-schaar.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+scherm: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-scherm.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+schip: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-schip.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+schoen: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-schoen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+school: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-school.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+schrijf: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-schrijf.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+schrijven: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-schrijven.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+schroevendraaier: Jcwf | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-schroevendraaier.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+september: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-september.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+shirt: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-shirt.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+soep: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-soep.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+somalië: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Somali%C3%AB.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+sorry: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-sorry.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+spelen: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-spelen.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+spoor: Floor Arts, Deniz Başkent & Terrin N. Tamati; VariaNTS corpus speaker p01 | CC BY 4.0 | https://doi.org/10.5281/zenodo.3932039 | https://creativecommons.org/licenses/by/4.0/ |  | archief: https://zenodo.org/records/3932039/files/VariaNTS%20corpus.zip?download=1 | lokale MP3
+stage: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-stage.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+stap: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-stap.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+station: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-station.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+ster: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-ster.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+stoel: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-stoel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+stoelen: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-stoelen.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+stop: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-stop.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+student: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-student.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+stuk: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-stuk.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+supermarkt: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-supermarkt.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+syrië: Jcwf | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Syri%C3%AB.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+taak: Floor Arts, Deniz Başkent & Terrin N. Tamati; VariaNTS corpus speaker p01 | CC BY 4.0 | https://doi.org/10.5281/zenodo.3932039 | https://creativecommons.org/licenses/by/4.0/ |  | archief: https://zenodo.org/records/3932039/files/VariaNTS%20corpus.zip?download=1 | lokale MP3
+tachtig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+tand: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-tand.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+tandenborstel: GerardM | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-tandenborstel.ogg | http://creativecommons.org/licenses/by-sa/3.0/ |  | archief:  | bron bekend; niet lokaal
+tante: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-tante.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+tas: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-tas.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+taxi: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-taxi.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+team: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-team.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+telefoon: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-telefoon.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+thee: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-thee.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+tien: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-tien.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+toetsenbord: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-toetsenbord.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+tomaat: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-tomaat.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+tot morgen: PaulP | CC BY-NC 4.0 | https://tatoeba.org/en/sentences/show/1108686 | https://creativecommons.org/licenses/by-nc/4.0/ |  | archief:  | lokale MP3
+tot ziens: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+trein: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-trein.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+turkije: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-Turkije.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+twaalf: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+twee: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+twintig: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-twintig.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+uitchecken: marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-uitchecken.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+uitleg: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-uitleg.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+uur: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-uur.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vader: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vader.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vandaag: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vandaag.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+veertien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+veertig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+vegetarisch: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vegetarisch.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+veilig: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-veilig.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vertraging: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vertraging.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+vertrek: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vertrek.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+vier: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vier.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vierkant: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vierkant.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vies: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vies.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vijf: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vijf.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vijfentwintig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+vijftien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+vijftig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+vinger: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vinger.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vis: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vis.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+voet: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-voet.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vraag: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vraag.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vraagteken: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-vraagteken.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+vriend: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vriend.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+vrijdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+vuur: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-vuur.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+waar: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-waar.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+waar kom je vandaan: Jcwf | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Nl-waar_kom_je_vandaan.ogg | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | bron bekend; niet lokaal
+wandelen: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-wandelen.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+water: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-water.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief:  | lokale MP3
+weg: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-weg.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+welkom: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-welkom.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+welterusten: Marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-welterusten.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+werkplek: marcel coenders | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-werkplek.ogg | https://creativecommons.org/licenses/by-sa/3.0 |  | archief:  | bron bekend; niet lokaal
+wij: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-wij.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+winkel: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-winkel.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+wit: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-wit.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+woensdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+wortel: Gerard Meijssen | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Nl-wortel.ogg | http://creativecommons.org/licenses/by-sa/3.0/ | Copyright© GerardM 2004-2007 | archief: https://web.archive.org/web/20130527070601id_/http://download.shtooka.net/nld-wcp_flac.tar | lokale MP3
+zaterdag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+zeep: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zeep.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zes: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zes.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zestien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+zestig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+zeven: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zeven.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zeventien: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+zeventig: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130526193110id_/http://download.shtooka.net/nld-balm-dorenda-num_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka | archief:  | lokale MP3
+ziek: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-ziek.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zij: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zij.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zon: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zon.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zondag: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief: https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | lokale MP3
+zus: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-zus.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
+zwart: Dorenda Snieder | CC BY 3.0 US | https://web.archive.org/web/20130527044525id_/http://download.shtooka.net/nld-balm-dorenda_flac.tar | https://creativecommons.org/licenses/by/3.0/us/ | Copyright© 2010 Association Shtooka (France) | archief:  | lokale MP3
+één: Speaker: Robin van der Vliet
+Recorder: Robin van der Vliet | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:LL-Q7411_(nld)-Robin_van_der_Vliet-%C3%A9%C3%A9n.wav | https://creativecommons.org/licenses/by-sa/4.0 |  | archief: https://web.archive.org/web/20250224185215id_/https://lingualibre.org/datasets/Q35-nld-Dutch.zip | lokale MP3
